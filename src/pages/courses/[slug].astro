@@ -81,7 +81,7 @@ const syllabusSchema = {
       <dl class="course-fit-card">
         <div>
           <dt>Who this is for</dt>
-          <dd>{path.data.audience}</dd>
+          <dd>{course.data.audience ?? path.data.audience}</dd>
         </div>
         <div>
           <dt>First course outcome</dt>

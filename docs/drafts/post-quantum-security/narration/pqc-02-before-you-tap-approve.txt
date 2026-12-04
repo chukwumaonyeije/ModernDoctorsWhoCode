@@ -1,0 +1,38 @@
+Before You Tap Approve: Second-Factor Authentication.
+
+Your phone asks you to approve a sign-in while you are preparing for the next patient. You did not start a sign-in. In this practice scenario, the correct first action is to deny it.
+
+Second-factor authentication adds another kind of proof to a password. A password is something you know; a registered device or security key is something you have. Multifactor authentication, or MFA, requires proof from different categories. Two passwords do not make two factors.
+
+Approve only a sign-in you initiated and recognize. Never read a login code to a caller.
+
+The options do not protect equally
+
+Sign-in option: Work-approved passkey or FIDO2 security key.  What staff should know: Resists fake-site sign-in because authentication is bound to the legitimate site. Use when supported and approved.
+Sign-in option: Authenticator-app code.  What staff should know: Adds protection, but a fake page or caller can steal the code.
+Sign-in option: Push notification with number matching.  What staff should know: Reduces approval-fatigue attacks; still not phishing-resistant.
+Sign-in option: Text-message code.  What staff should know: Has interception and phone-number takeover risks. Keep available MFA enabled while arranging a stronger option.
+
+CISA favors phishing-resistant MFA. A passkey can replace password entry and use a device PIN or biometric to unlock the credential. Its exact setup determines how authentication requirements are met. CISA MFA guidance; MDN passkey documentation
+
+Phishing-resistant does not mean invulnerable. Malware, a stolen signed-in session, and weak recovery processes remain concerns. A passkey also does not prove that every connection behind a portal uses post-quantum cryptography.
+
+Rehearse the interruption
+
+Unexpected prompt: Deny it and report it through the known IT or security contact. Repeated prompts are a warning; a single unexpected prompt is not proof that your password was stolen.
+
+Caller requesting a code: End the call. Use the vendor's saved support number or a trusted directory. Do not use the callback number supplied by the caller.
+
+Accidental approval: Stop interacting with the request and report immediately, including the time and account involved. Follow the response team's instructions. They may need to revoke active sessions and reset credentials. Do not delay reporting while trying to repair everything yourself.
+
+Lost or replaced phone: Use the recovery route arranged with IT. Do not ask a colleague to approve requests on your behalf. Store backup recovery material only where the practice permits it.
+
+Practice and check
+
+In pairs, rehearse a caller saying, “I need your code to release the claim.” The response is: “I will contact support through our saved number.” Use fictional accounts and no real codes.
+
+Check: Does matching the number supplied by a caller make the request safe?
+
+Answer: No. Use only the sign-in you started through the approved service. A caller can relay a number from their own attempt.
+
+Make denial and immediate reporting routine. Staff should never have to choose between reporting a mistake and keeping their job safe.

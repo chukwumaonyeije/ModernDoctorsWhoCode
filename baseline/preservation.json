@@ -3756,6 +3756,61 @@
       "canonical": [
         "https://www.doctorswhocode.blog/blog/horses-not-zebras/"
       ]
+    },
+    "/blog/pqc-01-passwords-that-protect-the-practice/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/pqc-01-passwords-that-protect-the-practice/"
+      ]
+    },
+    "/blog/pqc-02-before-you-tap-approve/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/pqc-02-before-you-tap-approve/"
+      ]
+    },
+    "/blog/pqc-03-what-the-december-news-means/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/pqc-03-what-the-december-news-means/"
+      ]
+    },
+    "/blog/pqc-04-quantum-security-without-the-math/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/pqc-04-quantum-security-without-the-math/"
+      ]
+    },
+    "/blog/pqc-05-what-every-role-can-do-now/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/pqc-05-what-every-role-can-do-now/"
+      ]
+    },
+    "/blog/pqc-06-the-practices-next-90-days/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/pqc-06-the-practices-next-90-days/"
+      ]
+    },
+    "/courses/post-quantum-security-for-healthcare-teams/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/courses/post-quantum-security-for-healthcare-teams/"
+      ]
+    },
+    "/slides/post-quantum-security-tldr.html": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/slides/post-quantum-security-tldr.html"
+      ]
+    },
+    "/tags/healthcare-teams/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/healthcare-teams/"
+      ]
+    },
+    "/tags/post-quantum-cryptography/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/post-quantum-cryptography/"
+      ]
+    },
+    "/tags/post-quantum-security-for-healthcare-teams/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/post-quantum-security-for-healthcare-teams/"
+      ]
     }
   },
   "articles": {
@@ -21501,6 +21556,455 @@
         ],
         "bodyTextHash": "a42e5aa52090d5954e484f942ed8fbfb8fb1b3c438c58cd9174acdc074c3aacf"
       }
+    },
+    "pqc-01-passwords-that-protect-the-practice.mdx": {
+      "id": "pqc-01-passwords-that-protect-the-practice",
+      "route": "/blog/pqc-01-passwords-that-protect-the-practice/",
+      "bodyHash": "94a5b3aeaa33d1f683550a66f0e09acee84ab78f095e9865ce30f2dfcd12a2e5",
+      "frontmatter": {
+        "audioUrl": "/audio/pqc-01-passwords-that-protect-the-practice.mp3",
+        "title": "Start with Passwords That Protect the Practice",
+        "description": "Protect work email, patient records, and billing accounts with unique passwords, an approved password manager, and a workable recovery plan.",
+        "pubDate": "2026-12-04T07:00:00-05:00",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "tags": [
+          "cybersecurity",
+          "post-quantum cryptography",
+          "healthcare teams",
+          "post-quantum-security-for-healthcare-teams"
+        ],
+        "category": "Clinical Informatics",
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/posts/pqc-01-passwords-that-protect-the-practice-hero.png",
+          "alt": "Overhead view of a reception workstation with a closed notebook, a badge, and a small physical key, no visible patient information."
+        }
+      },
+      "rendered": {
+        "title": "Start with Passwords That Protect the Practice | Doctors Who Code",
+        "description": "Protect work email, patient records, and billing accounts with unique passwords, an approved password manager, and a workable recovery plan.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/pqc-01-passwords-that-protect-the-practice/"
+        ],
+        "published": "2026-12-04T12:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/pqc-01-passwords-that-protect-the-practice.png",
+        "audio": [
+          "/audio/pqc-01-passwords-that-protect-the-practice.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/pqc-01-passwords-that-protect-the-practice-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Protect work email, patient records, and billing accounts with unique passwords, an approved password manager, and a workable recovery plan.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Start with Passwords That Protect the Practice | Doctors Who Code",
+          "og:description": "Protect work email, patient records, and billing accounts with unique passwords, an approved password manager, and a workable recovery plan.",
+          "og:image": "https://www.doctorswhocode.blog/og/pqc-01-passwords-that-protect-the-practice.png",
+          "og:image:alt": "Start with Passwords That Protect the Practice | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/pqc-01-passwords-that-protect-the-practice/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Start with Passwords That Protect the Practice | Doctors Who Code",
+          "twitter:description": "Protect work email, patient records, and billing accounts with unique passwords, an approved password manager, and a workable recovery plan.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/pqc-01-passwords-that-protect-the-practice.png",
+          "article:published_time": "2026-12-04T12:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "lesson-context-title",
+          "make-the-password-useful",
+          "remove-the-shared-login-shortcut",
+          "practice-a-three-account-review",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "33a3f1f70d25c9a4776e945ec00df09521e7818f264ba0a4c763272acaf8b606"
+      }
+    },
+    "pqc-02-before-you-tap-approve.mdx": {
+      "id": "pqc-02-before-you-tap-approve",
+      "route": "/blog/pqc-02-before-you-tap-approve/",
+      "bodyHash": "cdef960d5084011e026d54c5e65e3bda8960fed4ea1cf31e6acadad8609b85ba",
+      "frontmatter": {
+        "audioUrl": "/audio/pqc-02-before-you-tap-approve.mp3",
+        "title": "Before You Tap Approve: Second-Factor Authentication",
+        "description": "Recognize unexpected login prompts, compare MFA options, and practice what to do when someone asks for a code or you approve a request by mistake.",
+        "pubDate": "2026-12-04T07:01:00-05:00",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "tags": [
+          "cybersecurity",
+          "post-quantum cryptography",
+          "healthcare teams",
+          "post-quantum-security-for-healthcare-teams"
+        ],
+        "category": "Clinical Informatics",
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/posts/pqc-02-before-you-tap-approve-hero.png",
+          "alt": "Close view of a clinician holding a phone with abstract blank interface blocks, corridor softly blurred behind, no readable screen."
+        }
+      },
+      "rendered": {
+        "title": "Before You Tap Approve: Second-Factor Authentication | Doctors Who Code",
+        "description": "Recognize unexpected login prompts, compare MFA options, and practice what to do when someone asks for a code or you approve a request by mistake.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/pqc-02-before-you-tap-approve/"
+        ],
+        "published": "2026-12-04T12:01:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/pqc-02-before-you-tap-approve.png",
+        "audio": [
+          "/audio/pqc-02-before-you-tap-approve.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/pqc-02-before-you-tap-approve-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Recognize unexpected login prompts, compare MFA options, and practice what to do when someone asks for a code or you approve a request by mistake.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Before You Tap Approve: Second-Factor Authentication | Doctors Who Code",
+          "og:description": "Recognize unexpected login prompts, compare MFA options, and practice what to do when someone asks for a code or you approve a request by mistake.",
+          "og:image": "https://www.doctorswhocode.blog/og/pqc-02-before-you-tap-approve.png",
+          "og:image:alt": "Before You Tap Approve: Second-Factor Authentication | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/pqc-02-before-you-tap-approve/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Before You Tap Approve: Second-Factor Authentication | Doctors Who Code",
+          "twitter:description": "Recognize unexpected login prompts, compare MFA options, and practice what to do when someone asks for a code or you approve a request by mistake.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/pqc-02-before-you-tap-approve.png",
+          "article:published_time": "2026-12-04T12:01:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "lesson-context-title",
+          "the-options-do-not-protect-equally",
+          "rehearse-the-interruption",
+          "practice-and-check",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "62f5e2fca5a1e8e854048031d2ebf14454e494c8cda4f059d90b5ed9ebad580f"
+      }
+    },
+    "pqc-03-what-the-december-news-means.mdx": {
+      "id": "pqc-03-what-the-december-news-means",
+      "route": "/blog/pqc-03-what-the-december-news-means/",
+      "bodyHash": "810062bc14c7747ae806949297b18e2b91bc609d03c38aa3d8ca853ec9a56f09",
+      "frontmatter": {
+        "audioUrl": "/audio/pqc-03-what-the-december-news-means.mp3",
+        "title": "What the December 2026 Security News Means in Clinic",
+        "description": "Read the December 2026 encryption announcements without panic: what officials confirmed, what remains unknown, and what changes for healthcare staff.",
+        "pubDate": "2026-12-04T07:02:00-05:00",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "tags": [
+          "cybersecurity",
+          "post-quantum cryptography",
+          "healthcare teams",
+          "post-quantum-security-for-healthcare-teams"
+        ],
+        "category": "Clinical Informatics",
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/posts/pqc-03-what-the-december-news-means-hero.png",
+          "alt": "Wide view of a small clinical team around a meeting table, a folded newspaper and blank planning cards, calm morning light."
+        }
+      },
+      "rendered": {
+        "title": "What the December 2026 Security News Means in Clinic | Doctors Who Code",
+        "description": "Read the December 2026 encryption announcements without panic: what officials confirmed, what remains unknown, and what changes for healthcare staff.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/pqc-03-what-the-december-news-means/"
+        ],
+        "published": "2026-12-04T12:02:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/pqc-03-what-the-december-news-means.png",
+        "audio": [
+          "/audio/pqc-03-what-the-december-news-means.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/pqc-03-what-the-december-news-means-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Read the December 2026 encryption announcements without panic: what officials confirmed, what remains unknown, and what changes for healthcare staff.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "What the December 2026 Security News Means in Clinic | Doctors Who Code",
+          "og:description": "Read the December 2026 encryption announcements without panic: what officials confirmed, what remains unknown, and what changes for healthcare staff.",
+          "og:image": "https://www.doctorswhocode.blog/og/pqc-03-what-the-december-news-means.png",
+          "og:image:alt": "What the December 2026 Security News Means in Clinic | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/pqc-03-what-the-december-news-means/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "What the December 2026 Security News Means in Clinic | Doctors Who Code",
+          "twitter:description": "Read the December 2026 encryption announcements without panic: what officials confirmed, what remains unknown, and what changes for healthcare staff.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/pqc-03-what-the-december-news-means.png",
+          "article:published_time": "2026-12-04T12:02:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "lesson-context-title",
+          "what-was-confirmed",
+          "keep-three-issues-separate",
+          "what-changes-on-the-ground",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "816ce564bad9a6c6a39f66b70cd5519a50b7b1d23b2af1a716d612b89da55d62"
+      }
+    },
+    "pqc-04-quantum-security-without-the-math.mdx": {
+      "id": "pqc-04-quantum-security-without-the-math",
+      "route": "/blog/pqc-04-quantum-security-without-the-math/",
+      "bodyHash": "fc560c4296e8edfea626a3c52662b58dbb8b1e9e17e692c13664832642a99425",
+      "frontmatter": {
+        "audioUrl": "/audio/pqc-04-quantum-security-without-the-math.mp3",
+        "title": "Post-Quantum Cryptography Without the Math",
+        "description": "Understand encryption, digital signatures, and harvest now, decrypt later through one patient-report journey. No coding or physics required.",
+        "pubDate": "2026-12-04T07:03:00-05:00",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "tags": [
+          "cybersecurity",
+          "post-quantum cryptography",
+          "healthcare teams",
+          "post-quantum-security-for-healthcare-teams"
+        ],
+        "category": "Clinical Informatics",
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/posts/pqc-04-quantum-security-without-the-math-hero.png",
+          "alt": "Conceptual illustration of an unmarked medical report passing through three transparent protective envelopes, wide composition."
+        }
+      },
+      "rendered": {
+        "title": "Post-Quantum Cryptography Without the Math | Doctors Who Code",
+        "description": "Understand encryption, digital signatures, and harvest now, decrypt later through one patient-report journey. No coding or physics required.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/pqc-04-quantum-security-without-the-math/"
+        ],
+        "published": "2026-12-04T12:03:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/pqc-04-quantum-security-without-the-math.png",
+        "audio": [
+          "/audio/pqc-04-quantum-security-without-the-math.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/pqc-04-quantum-security-without-the-math-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Understand encryption, digital signatures, and harvest now, decrypt later through one patient-report journey. No coding or physics required.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Post-Quantum Cryptography Without the Math | Doctors Who Code",
+          "og:description": "Understand encryption, digital signatures, and harvest now, decrypt later through one patient-report journey. No coding or physics required.",
+          "og:image": "https://www.doctorswhocode.blog/og/pqc-04-quantum-security-without-the-math.png",
+          "og:image:alt": "Post-Quantum Cryptography Without the Math | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/pqc-04-quantum-security-without-the-math/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Post-Quantum Cryptography Without the Math | Doctors Who Code",
+          "twitter:description": "Understand encryption, digital signatures, and harvest now, decrypt later through one patient-report journey. No coding or physics required.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/pqc-04-quantum-security-without-the-math.png",
+          "article:published_time": "2026-12-04T12:03:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "lesson-context-title",
+          "three-different-jobs",
+          "why-someone-elses-future-computer-matters-now",
+          "the-names-you-may-hear",
+          "follow-the-whole-report",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "eaa7813cd62b2748eb6764710c9ed7600a626395fe1f71a41762064e6b97ce37"
+      }
+    },
+    "pqc-05-what-every-role-can-do-now.mdx": {
+      "id": "pqc-05-what-every-role-can-do-now",
+      "route": "/blog/pqc-05-what-every-role-can-do-now/",
+      "bodyHash": "a22c352f7f134aa1b35123cb78df5577332b3a8420c47a9cdf60ee46732f2d8e",
+      "frontmatter": {
+        "audioUrl": "/audio/pqc-05-what-every-role-can-do-now.mp3",
+        "title": "What Physicians, APPs, Front Office, and Billing Can Do Now",
+        "description": "Turn safer sign-in into a team routine with role-specific actions, a reporting script, a downtime rehearsal, and a printable clinic checklist.",
+        "pubDate": "2026-12-04T07:04:00-05:00",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "tags": [
+          "cybersecurity",
+          "post-quantum cryptography",
+          "healthcare teams",
+          "post-quantum-security-for-healthcare-teams"
+        ],
+        "category": "Clinical Informatics",
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/posts/pqc-05-what-every-role-can-do-now-hero.png",
+          "alt": "Four distinct work areas of a clinic in one cutaway illustration: examination room, care desk, reception, billing, no readable text."
+        }
+      },
+      "rendered": {
+        "title": "What Physicians, APPs, Front Office, and Billing Can Do Now | Doctors Who Code",
+        "description": "Turn safer sign-in into a team routine with role-specific actions, a reporting script, a downtime rehearsal, and a printable clinic checklist.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/pqc-05-what-every-role-can-do-now/"
+        ],
+        "published": "2026-12-04T12:04:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/pqc-05-what-every-role-can-do-now.png",
+        "audio": [
+          "/audio/pqc-05-what-every-role-can-do-now.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/pqc-05-what-every-role-can-do-now-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Turn safer sign-in into a team routine with role-specific actions, a reporting script, a downtime rehearsal, and a printable clinic checklist.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "What Physicians, APPs, Front Office, and Billing Can Do Now | Doctors Who Code",
+          "og:description": "Turn safer sign-in into a team routine with role-specific actions, a reporting script, a downtime rehearsal, and a printable clinic checklist.",
+          "og:image": "https://www.doctorswhocode.blog/og/pqc-05-what-every-role-can-do-now.png",
+          "og:image:alt": "What Physicians, APPs, Front Office, and Billing Can Do Now | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/pqc-05-what-every-role-can-do-now/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "What Physicians, APPs, Front Office, and Billing Can Do Now | Doctors Who Code",
+          "twitter:description": "Turn safer sign-in into a team routine with role-specific actions, a reporting script, a downtime rehearsal, and a printable clinic checklist.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/pqc-05-what-every-role-can-do-now.png",
+          "article:published_time": "2026-12-04T12:04:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "lesson-context-title",
+          "match-the-action-to-the-job",
+          "a-reporting-script-that-works-under-pressure",
+          "keep-care-moving-safely",
+          "practice-the-five-minute-huddle",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "22d434b3700626997c8c19a80431cb38256bc52161b2262fbb095052fa7c4f88"
+      }
+    },
+    "pqc-06-the-practices-next-90-days.mdx": {
+      "id": "pqc-06-the-practices-next-90-days",
+      "route": "/blog/pqc-06-the-practices-next-90-days/",
+      "bodyHash": "fae0b292e3f8cd3013fd249e07109dbfdba4197d859250e6ebc7d2a504996f1a",
+      "frontmatter": {
+        "audioUrl": "/audio/pqc-06-the-practices-next-90-days.mp3",
+        "title": "The Practice Plan: Now, Next, and Beyond 90 Days",
+        "description": "Assign ownership, map one patient-data workflow, ask vendors precise questions, and plan a tested post-quantum transition without disrupting care.",
+        "pubDate": "2026-12-04T07:05:00-05:00",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "tags": [
+          "cybersecurity",
+          "post-quantum cryptography",
+          "healthcare teams",
+          "post-quantum-security-for-healthcare-teams"
+        ],
+        "category": "Clinical Informatics",
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/posts/pqc-06-the-practices-next-90-days-hero.png",
+          "alt": "A practice leader and technician arranging blank workflow cards beside an ultrasound console, balanced wide view."
+        }
+      },
+      "rendered": {
+        "title": "The Practice Plan: Now, Next, and Beyond 90 Days | Doctors Who Code",
+        "description": "Assign ownership, map one patient-data workflow, ask vendors precise questions, and plan a tested post-quantum transition without disrupting care.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/pqc-06-the-practices-next-90-days/"
+        ],
+        "published": "2026-12-04T12:05:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/pqc-06-the-practices-next-90-days.png",
+        "audio": [
+          "/audio/pqc-06-the-practices-next-90-days.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/pqc-06-the-practices-next-90-days-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Assign ownership, map one patient-data workflow, ask vendors precise questions, and plan a tested post-quantum transition without disrupting care.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "The Practice Plan: Now, Next, and Beyond 90 Days | Doctors Who Code",
+          "og:description": "Assign ownership, map one patient-data workflow, ask vendors precise questions, and plan a tested post-quantum transition without disrupting care.",
+          "og:image": "https://www.doctorswhocode.blog/og/pqc-06-the-practices-next-90-days.png",
+          "og:image:alt": "The Practice Plan: Now, Next, and Beyond 90 Days | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/pqc-06-the-practices-next-90-days/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "The Practice Plan: Now, Next, and Beyond 90 Days | Doctors Who Code",
+          "twitter:description": "Assign ownership, map one patient-data workflow, ask vendors precise questions, and plan a tested post-quantum transition without disrupting care.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/pqc-06-the-practices-next-90-days.png",
+          "article:published_time": "2026-12-04T12:05:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "lesson-context-title",
+          "now-make-access-and-reporting-work",
+          "next-30-days-follow-one-workflow",
+          "ask-vendors-three-concrete-questions",
+          "by-90-days-prepare-or-run-a-supported-pilot",
+          "beyond-90-days-maintain-the-plan",
+          "capstone-and-staff-presentation",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "1e8113bb274576a49aff13738fe226199714d601597350d1cc4be69cf7baef2f"
+      }
     }
   },
   "sourceHashes": {
@@ -21907,7 +22411,20 @@
     "/audio/why-i-am-leaving-notion-for-obsidian-markdown-and-github.mp3": "258d76a57b6cecd027d665b4d6dfac0b2b8023f65178d5a9298fe7b19748bdd1",
     "/images/posts/notion-to-obsidian-markdown-github-hero.png": "9c72d4ed92b1cbd8dde0cba78cfd058dbfac4c7a331e524b5559543c30110fad",
     "/audio/horses-not-zebras.mp3": "d4538f13d52821c9303961668eef34c399e55a3bf8963aac0e67ae600afc9128",
-    "/images/posts/horses-not-zebras-hero.png": "273c5eb7b6df01f32f2a1be866d0a1fdcd5acea71fc6ff3b2773ca53b72e22e1"
+    "/images/posts/horses-not-zebras-hero.png": "273c5eb7b6df01f32f2a1be866d0a1fdcd5acea71fc6ff3b2773ca53b72e22e1",
+    "/audio/pqc-01-passwords-that-protect-the-practice.mp3": "84e3574a70cd3ab1a57375f97a5c58153cecc0dcd2ebcccb4200886ef05d6c95",
+    "/audio/pqc-02-before-you-tap-approve.mp3": "be645d3e86a14c2aa4046ee9e77f89ae1f35d09acd2bfa1d0012ddc6c337b4ca",
+    "/audio/pqc-03-what-the-december-news-means.mp3": "02ba39e62516741e36fc2fd98b317f1352bb1efc9c02a9bf8116a3ca6874ac8b",
+    "/audio/pqc-04-quantum-security-without-the-math.mp3": "67ca22fbede5dd5ff2f1049e6da60a14a9971e817da5d1bb25cf9e7456391d23",
+    "/audio/pqc-05-what-every-role-can-do-now.mp3": "18c75ff720a816ac8d304d4fc6561cf77f9a941c0b5d53ddaac8cddc78f0af73",
+    "/audio/pqc-06-the-practices-next-90-days.mp3": "85d63040840f4024534066a495f4685ffcf030e7feec3ed0d6668d991bda94ad",
+    "/images/posts/pqc-01-passwords-that-protect-the-practice-hero.png": "07e03544aace74003ba6cf5823f674c5e90bfa13939ed6cba3491961d6c2bb91",
+    "/images/posts/pqc-02-before-you-tap-approve-hero.png": "0a123bd9e8103c2ee06650c5e0c25ebf4be8fc29a871fe5878743c71df5dbdff",
+    "/images/posts/pqc-03-what-the-december-news-means-hero.png": "cb9966270f93d96e3550d361aaf8bf92f7deba2e1961270abd2fb529a7f3ab17",
+    "/images/posts/pqc-04-quantum-security-without-the-math-hero.png": "c5af102d04cc82479f9d7b31b872f5aa444f76b829bd1092609fbe3f0ebceb01",
+    "/images/posts/pqc-05-what-every-role-can-do-now-hero.png": "49ebc96cb628e773e0d77f4166347f402b4cdf7f5040b66eb7785485f51a3b5d",
+    "/images/posts/pqc-06-the-practices-next-90-days-hero.png": "fb517e2930d1367ac81c1b7275ee189d0c29d6763c73a45b9ceda9c26bfb765d",
+    "/slides/post-quantum-security-tldr.html": "dd1c32c7b6811db04eb3e225141313af9b658e4174f88df96f425d90ab4a0dd5"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -22530,7 +23047,25 @@
     "/og/why-i-am-leaving-notion-for-obsidian-markdown-and-github.png",
     "/audio/horses-not-zebras.mp3",
     "/images/posts/horses-not-zebras-hero.png",
-    "/og/horses-not-zebras.png"
+    "/og/horses-not-zebras.png",
+    "/audio/pqc-01-passwords-that-protect-the-practice.mp3",
+    "/audio/pqc-02-before-you-tap-approve.mp3",
+    "/audio/pqc-03-what-the-december-news-means.mp3",
+    "/audio/pqc-04-quantum-security-without-the-math.mp3",
+    "/audio/pqc-05-what-every-role-can-do-now.mp3",
+    "/audio/pqc-06-the-practices-next-90-days.mp3",
+    "/images/posts/pqc-01-passwords-that-protect-the-practice-hero.png",
+    "/images/posts/pqc-02-before-you-tap-approve-hero.png",
+    "/images/posts/pqc-03-what-the-december-news-means-hero.png",
+    "/images/posts/pqc-04-quantum-security-without-the-math-hero.png",
+    "/images/posts/pqc-05-what-every-role-can-do-now-hero.png",
+    "/images/posts/pqc-06-the-practices-next-90-days-hero.png",
+    "/og/pqc-01-passwords-that-protect-the-practice.png",
+    "/og/pqc-02-before-you-tap-approve.png",
+    "/og/pqc-03-what-the-december-news-means.png",
+    "/og/pqc-04-quantum-security-without-the-math.png",
+    "/og/pqc-05-what-every-role-can-do-now.png",
+    "/og/pqc-06-the-practices-next-90-days.png"
   ],
   "redirects": [
     {
@@ -23714,6 +24249,36 @@
       "title": "Horses, Not Zebras: The Debugging Rule That Saves Your Weekend",
       "description": "I spent 90 minutes investigating a framework. The problem was a missing variable. A physician&apos;s rule for debugging before adding complexity.",
       "published": "Fri, 27 Nov 2026 00:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/pqc-06-the-practices-next-90-days/": {
+      "title": "The Practice Plan: Now, Next, and Beyond 90 Days",
+      "description": "Assign ownership, map one patient-data workflow, ask vendors precise questions, and plan a tested post-quantum transition without disrupting care.",
+      "published": "Fri, 04 Dec 2026 12:05:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/pqc-05-what-every-role-can-do-now/": {
+      "title": "What Physicians, APPs, Front Office, and Billing Can Do Now",
+      "description": "Turn safer sign-in into a team routine with role-specific actions, a reporting script, a downtime rehearsal, and a printable clinic checklist.",
+      "published": "Fri, 04 Dec 2026 12:04:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/pqc-04-quantum-security-without-the-math/": {
+      "title": "Post-Quantum Cryptography Without the Math",
+      "description": "Understand encryption, digital signatures, and harvest now, decrypt later through one patient-report journey. No coding or physics required.",
+      "published": "Fri, 04 Dec 2026 12:03:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/pqc-03-what-the-december-news-means/": {
+      "title": "What the December 2026 Security News Means in Clinic",
+      "description": "Read the December 2026 encryption announcements without panic: what officials confirmed, what remains unknown, and what changes for healthcare staff.",
+      "published": "Fri, 04 Dec 2026 12:02:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/pqc-02-before-you-tap-approve/": {
+      "title": "Before You Tap Approve: Second-Factor Authentication",
+      "description": "Recognize unexpected login prompts, compare MFA options, and practice what to do when someone asks for a code or you approve a request by mistake.",
+      "published": "Fri, 04 Dec 2026 12:01:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/pqc-01-passwords-that-protect-the-practice/": {
+      "title": "Start with Passwords That Protect the Practice",
+      "description": "Protect work email, patient records, and billing accounts with unique passwords, an approved password manager, and a workable recovery plan.",
+      "published": "Fri, 04 Dec 2026 12:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -24462,6 +25027,16 @@
     "https://www.doctorswhocode.blog/blog/clinical-visuals-06-deliver-a-visual-you-can-maintain/",
     "https://www.doctorswhocode.blog/courses/clinical-visuals-with-ai/",
     "https://www.doctorswhocode.blog/blog/why-i-am-leaving-notion-for-obsidian-markdown-and-github/",
-    "https://www.doctorswhocode.blog/blog/horses-not-zebras/"
+    "https://www.doctorswhocode.blog/blog/horses-not-zebras/",
+    "https://www.doctorswhocode.blog/blog/pqc-01-passwords-that-protect-the-practice/",
+    "https://www.doctorswhocode.blog/blog/pqc-02-before-you-tap-approve/",
+    "https://www.doctorswhocode.blog/blog/pqc-03-what-the-december-news-means/",
+    "https://www.doctorswhocode.blog/blog/pqc-04-quantum-security-without-the-math/",
+    "https://www.doctorswhocode.blog/blog/pqc-05-what-every-role-can-do-now/",
+    "https://www.doctorswhocode.blog/blog/pqc-06-the-practices-next-90-days/",
+    "https://www.doctorswhocode.blog/courses/post-quantum-security-for-healthcare-teams/",
+    "https://www.doctorswhocode.blog/tags/healthcare-teams/",
+    "https://www.doctorswhocode.blog/tags/post-quantum-cryptography/",
+    "https://www.doctorswhocode.blog/tags/post-quantum-security-for-healthcare-teams/"
   ]
 }

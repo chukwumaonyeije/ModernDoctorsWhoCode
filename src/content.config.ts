@@ -73,6 +73,7 @@ const courses = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    audience: z.string().optional(),
     path: reference('paths'),
     difficulty,
     outcomes: z.array(z.string()).min(1),

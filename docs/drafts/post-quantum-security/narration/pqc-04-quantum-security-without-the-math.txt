@@ -1,0 +1,45 @@
+Post-Quantum Cryptography Without the Math.
+
+An imaging report moves from a machine to an archive, then to the EHR and a referring office. The report travels quickly. Its information can remain sensitive long after the equipment is replaced.
+
+I use that journey to explain why post-quantum planning belongs in healthcare. Knowing how the report moves is more useful to this audience than memorizing an algorithm name.
+
+Protect access today. Plan protection for the years the information remains sensitive.
+
+Three different jobs
+
+Authentication checks who is trying to enter an account. Your password and second factor help with this job.
+
+Encryption makes information unreadable without the right key. Systems protect information in transit and in storage. Those are separate places to inspect.
+
+Digital signatures help verify origin and detect changes. For example, a device needs to check that a software update came from its manufacturer. This is not the same thing as an image of a handwritten signature.
+
+Some public-key methods used to establish keys and verify signatures are vulnerable in principle to sufficiently capable quantum computers. Post-quantum cryptography (PQC) provides replacement methods designed to resist both conventional and quantum attacks. It runs on ordinary computers; a clinic does not need to buy a quantum computer. NIST plain-language explanation
+
+Why someone else's future computer matters now
+
+“Harvest now, decrypt later” means collecting encrypted information and retaining it in the hope of decoding it later. This is a risk model, not evidence that a particular patient's record has been collected.
+
+Consider a fictional prenatal genetic report. A new password next month cannot change the underlying genetic information. Upgrading a connection later also cannot retrieve a copy someone already captured.
+
+Do not infer a specific break date. The arrival and capabilities of relevant hardware remain uncertain. Preparation takes time even when the date of the threat is unknown. NIST explanation of long-term risk
+
+The names you may hear
+
+NIST finalized three initial standards in August 2024. ML-KEM helps systems establish a shared secret key. ML-DSA and SLH-DSA provide digital signatures. Staff do not need to choose among them; these names help practice leaders ask precise vendor questions. NIST standards announcement
+
+Do not treat all encryption as one lock that fails at once. The public-key transition is different from replacing the symmetric encryption used to protect bulk data. Keep existing approved protections enabled while qualified teams plan changes.
+
+Follow the whole report
+
+Machine → imaging archive → EHR → referring office or patient portal.
+
+Each arrow may use a different service or connection. Each system may retain another copy. A protected browser connection says nothing by itself about the next connection, stored backups, or how the machine verifies updates.
+
+Practice: Draw that journey using a fictional report. Circle the steps your team cannot explain. Ask IT or the vendor to fill those gaps; do not guess.
+
+Check: Does a passkey make the full report journey post-quantum protected?
+
+Answer: No. It improves sign-in protection. The surrounding connections, stored data protections, and digital signatures need their own assessment.
+
+Know who owns the next handoff. A record does not stop needing protection when it leaves your screen.

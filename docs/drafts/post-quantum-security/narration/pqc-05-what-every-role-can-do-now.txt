@@ -1,0 +1,48 @@
+What Physicians, APPs, Front Office, and Billing Can Do Now.
+
+The schedule is full. A payer caller says a claim will stay blocked unless billing supplies a code. At reception, an email asks for a patient roster through a new upload page.
+
+Both are fictional exercises. Neither requires staff to diagnose a cryptographic failure. Each requires a pause, a known contact route, and permission to report a concern.
+
+Verify the request through a route you already trust. Report mistakes immediately.
+
+Match the action to the job
+
+Role: Physicians.  Do now: Use your own EHR and prescribing accounts. Deny unexpected prompts. Lock your workstation.  Escalate to the responsible team: Lost access, suspicious approvals, and updates that interrupt care.
+Role: Advanced practice providers (APPs).  Do now: Protect prescribing and messaging access. Arrange approved recovery before changing phones.  Escalate to the responsible team: A request to use a supervisor's login or bypass a security control.
+Role: Front office.  Do now: Use saved portal links. Verify unfamiliar roster or insurance-upload requests through known contacts.  Escalate to the responsible team: New upload destinations, shared accounts, and unusual requests for patient data.
+Role: Billing.  Do now: Protect payer and clearinghouse accounts. Independently verify bank-detail changes using an established contact and the practice's approval process.  Escalate to the responsible team: Code requests, payment redirection, or unexplained changes in payer access.
+Role: Practice manager.  Do now: Name the security contact and backup. Make recovery and downtime procedures available offline.  Escalate to the responsible team: Gaps requiring IT, vendor, privacy, or leadership decisions.
+
+HHS's voluntary healthcare cybersecurity goals include individual credentials, MFA, training, incident preparation, and vendor requirements. The exercises here translate those priorities into a proposed office routine. HHS goals
+
+A reporting script that works under pressure
+
+“At [time], I received [request] involving [system]. I [clicked, entered a code, approved, or denied]. Please tell me the next step.”
+
+Use the approved reporting channel. Do not include passwords or codes. Do not forward screenshots containing patient information through personal email or a group chat. The response team can arrange secure evidence collection.
+
+If you already approved a request, say so. Rapid reporting is more useful than a perfect reconstruction. Do not erase messages or investigate the caller yourself.
+
+Keep care moving safely
+
+Use approved downtime procedures when systems are unavailable. Staff should know where those instructions are and who authorizes the switch. Patient care and restoration need coordinated decisions.
+
+Never install a purported security fix from a caller, email attachment, or pop-up. Report it. Changes to clinical devices belong with IT, clinical engineering, and the manufacturer.
+
+Practice: the five-minute huddle
+
+Before the huddle, the manager fills in the primary reporting contact, backup contact, and downtime-instruction location on an internal copy of this checklist. Do not put those internal details into the public course.
+
+Everyone can find the approved reporting route.
+Everyone can explain what to do after an accidental approval.
+Each role has an individual-account or approved access-remediation plan.
+Recovery does not depend on borrowing another person's account.
+Billing can explain independent payment-change verification.
+Staff can find downtime instructions without logging into the unavailable system.
+
+Check: A caller correctly names your physician and payer. Does that establish their identity?
+
+Answer: No. Familiar details can be obtained elsewhere. End the interaction and verify using a known route.
+
+The reporting route must be easier to find than the workaround.

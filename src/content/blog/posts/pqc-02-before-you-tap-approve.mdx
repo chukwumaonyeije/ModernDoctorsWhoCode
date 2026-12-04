@@ -1,0 +1,58 @@
+---
+audioUrl: /audio/pqc-02-before-you-tap-approve.mp3
+title: "Before You Tap Approve: Second-Factor Authentication"
+description: "Recognize unexpected login prompts, compare MFA options, and practice what to do when someone asks for a code or you approve a request by mistake."
+pubDate: "2026-12-04T07:01:00-05:00"
+author: "Chukwuma Onyeije, MD, FACOG"
+authorUrl: "https://www.linkedin.com/in/chukwumaonyeije"
+tags: ["cybersecurity", "post-quantum cryptography", "healthcare teams", "post-quantum-security-for-healthcare-teams"]
+category: "Clinical Informatics"
+draft: false
+featured: false
+image:
+  url: "/images/posts/pqc-02-before-you-tap-approve-hero.png"
+  alt: "Close view of a clinician holding a phone with abstract blank interface blocks, corridor softly blurred behind, no readable screen."
+---
+
+import Callout from '../../../components/Callout.astro';
+
+{/* heroImagePrompt: Editorial illustration. Close view of a clinician holding a phone with abstract blank interface blocks, corridor softly blurred behind, no readable screen. Dark navy #0a0d1a, cyan #38bdf8, restrained teal #2dd4bf. Landscape 16:9. No text overlays, logos, or identifiable patients. */}
+
+Your phone asks you to approve a sign-in while you are preparing for the next patient. You did not start a sign-in. In this practice scenario, the correct first action is to deny it.
+
+Second-factor authentication adds another kind of proof to a password. A password is something you know; a registered device or security key is something you have. Multifactor authentication, or MFA, requires proof from different categories. Two passwords do not make two factors.
+
+<Callout type="warning">Approve only a sign-in you initiated and recognize. Never read a login code to a caller.</Callout>
+
+## The options do not protect equally
+
+| Sign-in option | What staff should know |
+| --- | --- |
+| Work-approved passkey or FIDO2 security key | Resists fake-site sign-in because authentication is bound to the legitimate site. Use when supported and approved. |
+| Authenticator-app code | Adds protection, but a fake page or caller can steal the code. |
+| Push notification with number matching | Reduces approval-fatigue attacks; still not phishing-resistant. |
+| Text-message code | Has interception and phone-number takeover risks. Keep available MFA enabled while arranging a stronger option. |
+
+CISA favors phishing-resistant MFA. A passkey can replace password entry and use a device PIN or biometric to unlock the credential. Its exact setup determines how authentication requirements are met. [CISA MFA guidance](https://www.cisa.gov/sites/default/files/2023-01/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf); [MDN passkey documentation](https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Passkeys)
+
+Phishing-resistant does not mean invulnerable. Malware, a stolen signed-in session, and weak recovery processes remain concerns. A passkey also does not prove that every connection behind a portal uses post-quantum cryptography.
+
+## Rehearse the interruption
+
+**Unexpected prompt:** Deny it and report it through the known IT or security contact. Repeated prompts are a warning; a single unexpected prompt is not proof that your password was stolen.
+
+**Caller requesting a code:** End the call. Use the vendor's saved support number or a trusted directory. Do not use the callback number supplied by the caller.
+
+**Accidental approval:** Stop interacting with the request and report immediately, including the time and account involved. Follow the response team's instructions. They may need to revoke active sessions and reset credentials. Do not delay reporting while trying to repair everything yourself.
+
+**Lost or replaced phone:** Use the recovery route arranged with IT. Do not ask a colleague to approve requests on your behalf. Store backup recovery material only where the practice permits it.
+
+## Practice and check
+
+In pairs, rehearse a caller saying, “I need your code to release the claim.” The response is: “I will contact support through our saved number.” Use fictional accounts and no real codes.
+
+**Check:** Does matching the number supplied by a caller make the request safe?
+
+**Answer:** No. Use only the sign-in you started through the approved service. A caller can relay a number from their own attempt.
+
+Make denial and immediate reporting routine. Staff should never have to choose between reporting a mistake and keeping their job safe.
