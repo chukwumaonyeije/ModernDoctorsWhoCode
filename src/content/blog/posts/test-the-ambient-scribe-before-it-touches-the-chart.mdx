@@ -1,0 +1,47 @@
+---
+title: "Test the Ambient Scribe Before It Touches the Chart"
+description: "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here's how I'd turn its REDI-ADS checklist into a clinic pilot."
+pubDate: 2026-12-06
+author: "Chukwuma Onyeije, MD, FACOG"
+authorUrl: "https://www.linkedin.com/in/chukwumaonyeije"
+tags: ["ambient ai", "clinical documentation", "clinical workflow"]
+category: "AI in Medicine"
+image:
+  url: "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp"
+  alt: "Dr. Chukwuma Onyeije reviews a draft note at a clinical workstation beside a desk microphone."
+draft: false
+featured: false
+readingTime: 5
+---
+
+Imagine a maternal-fetal medicine consult where the patient asks if she should start a medication today. You discuss it, then agree to wait. The ambient scribe produces a clean note before you leave the room. The plan says “start today.”
+
+You catch it before signing. The software saved you some typing. How much time did it save after you checked the plan against the conversation? And would the next clinician catch the same error at the end of a full clinic?
+
+That's the test I'd run before letting a scribe write into the EHR.
+
+## What 52 studies tell us
+
+On November 27, 2026, *The Lancet Digital Health* published a scoping review by Yuhe Ke and colleagues online ahead of print. The team searched PubMed, Scopus, Web of Science, and Embase through February 10, 2026. They found 52 empirical studies published between 2023 and 2026. Four were randomized controlled trials, or 7.7%. The other 48 used other designs, with observational studies and pilot implementations making up most of the evidence. [Full publication (DOI)](https://doi.org/10.1016/j.landig.2026.101109) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43103916/)
+
+Clinicians were generally satisfied with the tools. Formal accuracy audits were uncommon, omissions stood out in several evaluations, and patient perspectives were largely missing. Even microphone placement and room noise were often underreported. A scoping review maps what researchers have measured. Here, it shows how much we still need to learn about patient outcomes and whether the benefits hold up over time. [PubMed](https://pubmed.ncbi.nlm.nih.gov/43103916/)
+
+## Two tests for the same scribe
+
+The authors propose REDI-ADS, short for Readiness of Deployment and Implementation for Ambient Digital Scribes. It covers nine domains across four layers, from technical architecture and operational infrastructure to clinical implementation and institutional governance. I'd use its two tiers to put a specific question in front of the team at each stage. [Full publication (DOI)](https://doi.org/10.1016/j.landig.2026.101109)
+
+**Tier 1 asks whether the draft preserves what happened.** Run the same scripted encounters through each candidate. Check transcription and note accuracy separately. A missed “wait” may start at the microphone. A perfectly captured conversation can still yield the wrong plan if the model turns an option into a decision. Record omissions, invented details, and changes in meaning. Grade them by what could happen if the error reached the signed chart.
+
+**Tier 2 asks what happens when the tool joins the clinic.** Follow the encounter from patient consent through clinician review and chart signing. Find out how a patient declines and how the visit proceeds afterward. Measure the time everyone spends getting to a signed note, including correction and any work shifted to staff. Look for differences across visit types and interpreter-mediated encounters. Count licensing, integration, and staff time. Give someone responsibility for reviewing incidents and checking performance after updates.
+
+## What I'd build at Atlanta Perinatal Associates
+
+I'd put this paper first on our review list this week and adapt REDI-ADS into one vendor-neutral evaluation form. I'd use it for Heidi Health and any alternative ambient scribe, then repeat the affected tests for any future athenaOne integration. A change in how drafts enter the chart is a change in the workflow. Test where the draft lands, who can edit it, and how the signing clinician sees what changed.
+
+Start with a handful of fictional encounters. Include a medication discussed and deferred, a follow-up interval corrected near the end of the visit, and an interpreter-mediated conversation. For each case, write down the facts the note must preserve before anyone runs it. Record the tool version, room conditions, draft, error severity, and time to verify and correct. A spreadsheet is enough for the first pass.
+
+Before a limited clinical pilot, agree on what would pause it and who makes that call. I'd start with a simple rule. If a consequential error reaches a signed chart, pause the pilot and review how it got through. Keep the clinician review step in the workflow and compare total documentation time with the clinic's usual process.
+
+REDI-ADS is a proposed checklist. It still needs prospective validation and refinement with stakeholders before anyone can treat it as a certification standard. The paper discloses that Marcus Eng Hock Ong advised TIIM Healthcare and Ross Koppel received consulting fees from Regard and payment for expert testimony. The remaining authors declared no competing interests. I couldn't independently verify the full funding details. [PubMed](https://pubmed.ncbi.nlm.nih.gov/43103916/)
+
+Start with the note from the opening consult. Can your team show where “start today” entered the draft, who would catch it, and how much work it took to get to a note you could sign? Those are the results I'd bring to the next purchasing meeting.
