@@ -3811,6 +3811,11 @@
       "canonical": [
         "https://www.doctorswhocode.blog/tags/post-quantum-security-for-healthcare-teams/"
       ]
+    },
+    "/blog/test-the-ambient-scribe-before-it-touches-the-chart/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/"
+      ]
     }
   },
   "articles": {
@@ -22005,6 +22010,79 @@
         ],
         "bodyTextHash": "1e8113bb274576a49aff13738fe226199714d601597350d1cc4be69cf7baef2f"
       }
+    },
+    "test-the-ambient-scribe-before-it-touches-the-chart.mdx": {
+      "id": "test-the-ambient-scribe-before-it-touches-the-chart",
+      "route": "/blog/test-the-ambient-scribe-before-it-touches-the-chart/",
+      "bodyHash": "0abeb5ce3a0e41fed02e654ce13e4fd7c1c100e2e467101579d4b65bbe79ce87",
+      "frontmatter": {
+        "audioUrl": "/audio/test-the-ambient-scribe-before-it-touches-the-chart.mp3",
+        "title": "Test the Ambient Scribe Before It Touches the Chart",
+        "description": "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here's how I'd turn its REDI-ADS checklist into a clinic pilot.",
+        "pubDate": "2026-12-06T00:00:00.000Z",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "tags": [
+          "ambient ai",
+          "clinical documentation",
+          "clinical workflow"
+        ],
+        "category": "AI in Medicine",
+        "image": {
+          "url": "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp",
+          "alt": "Dr. Chukwuma Onyeije reviews a draft note at a clinical workstation beside a desk microphone."
+        },
+        "draft": false,
+        "featured": false,
+        "readingTime": 5
+      },
+      "rendered": {
+        "title": "Test the Ambient Scribe Before It Touches the Chart | Doctors Who Code",
+        "description": "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here's how I'd turn its REDI-ADS checklist into a clinic pilot.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/"
+        ],
+        "published": "2026-12-06T00:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/test-the-ambient-scribe-before-it-touches-the-chart.png",
+        "audio": [
+          "/audio/test-the-ambient-scribe-before-it-touches-the-chart.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp"
+          }
+        ],
+        "metadata": {
+          "description": "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here's how I'd turn its REDI-ADS checklist into a clinic pilot.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Test the Ambient Scribe Before It Touches the Chart | Doctors Who Code",
+          "og:description": "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here's how I'd turn its REDI-ADS checklist into a clinic pilot.",
+          "og:image": "https://www.doctorswhocode.blog/og/test-the-ambient-scribe-before-it-touches-the-chart.png",
+          "og:image:alt": "Test the Ambient Scribe Before It Touches the Chart | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Test the Ambient Scribe Before It Touches the Chart | Doctors Who Code",
+          "twitter:description": "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here's how I'd turn its REDI-ADS checklist into a clinic pilot.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/test-the-ambient-scribe-before-it-touches-the-chart.png",
+          "article:published_time": "2026-12-06T00:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "what-52-studies-tell-us",
+          "two-tests-for-the-same-scribe",
+          "what-id-build-at-atlanta-perinatal-associates",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "4f3785341f2361c78a44f0cb6ea8e1d500b41ebddb3fe083ac07edc1f71497b9"
+      }
     }
   },
   "sourceHashes": {
@@ -22424,7 +22502,9 @@
     "/images/posts/pqc-04-quantum-security-without-the-math-hero.png": "c5af102d04cc82479f9d7b31b872f5aa444f76b829bd1092609fbe3f0ebceb01",
     "/images/posts/pqc-05-what-every-role-can-do-now-hero.png": "49ebc96cb628e773e0d77f4166347f402b4cdf7f5040b66eb7785485f51a3b5d",
     "/images/posts/pqc-06-the-practices-next-90-days-hero.png": "fb517e2930d1367ac81c1b7275ee189d0c29d6763c73a45b9ceda9c26bfb765d",
-    "/slides/post-quantum-security-tldr.html": "dd1c32c7b6811db04eb3e225141313af9b658e4174f88df96f425d90ab4a0dd5"
+    "/slides/post-quantum-security-tldr.html": "dd1c32c7b6811db04eb3e225141313af9b658e4174f88df96f425d90ab4a0dd5",
+    "/audio/test-the-ambient-scribe-before-it-touches-the-chart.mp3": "d824dc32d6b1d0e02493a1ec8d1d9d583c6d2adbf8b0fdd57378266ca72b086a",
+    "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp": "afa51b168c8a7e2d0fec7d0483a2626d9628347ec360a7c6a917fdcda6f1810b"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23065,7 +23145,9 @@
     "/og/pqc-03-what-the-december-news-means.png",
     "/og/pqc-04-quantum-security-without-the-math.png",
     "/og/pqc-05-what-every-role-can-do-now.png",
-    "/og/pqc-06-the-practices-next-90-days.png"
+    "/og/pqc-06-the-practices-next-90-days.png",
+    "/audio/test-the-ambient-scribe-before-it-touches-the-chart.mp3",
+    "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp"
   ],
   "redirects": [
     {
@@ -24279,6 +24361,11 @@
       "title": "Start with Passwords That Protect the Practice",
       "description": "Protect work email, patient records, and billing accounts with unique passwords, an approved password manager, and a workable recovery plan.",
       "published": "Fri, 04 Dec 2026 12:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/": {
+      "title": "Test the Ambient Scribe Before It Touches the Chart",
+      "description": "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here&apos;s how I&apos;d turn its REDI-ADS checklist into a clinic pilot.",
+      "published": "Sun, 06 Dec 2026 00:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25037,6 +25124,7 @@
     "https://www.doctorswhocode.blog/courses/post-quantum-security-for-healthcare-teams/",
     "https://www.doctorswhocode.blog/tags/healthcare-teams/",
     "https://www.doctorswhocode.blog/tags/post-quantum-cryptography/",
-    "https://www.doctorswhocode.blog/tags/post-quantum-security-for-healthcare-teams/"
+    "https://www.doctorswhocode.blog/tags/post-quantum-security-for-healthcare-teams/",
+    "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/"
   ]
 }
