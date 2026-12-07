@@ -16,6 +16,7 @@ const blog = defineCollection({
     authorUrl: z.string().default('https://www.linkedin.com/in/chukwumaonyeije'),
     tags: z.array(z.string()).default([]),
     category: z.string().default('Technology'),
+    collection: z.enum(['ai-through-the-clinical-lens']).optional(),
     image: z
       .object({
         url: z.string(),

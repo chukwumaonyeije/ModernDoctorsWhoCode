@@ -1,4 +1,5 @@
 ---
+import { journalCollections } from '../../data/journal-collections';
 import { getReadingMetadata } from '../../utils/blog';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -55,6 +56,17 @@ const blogSchema = {
       </div>
       <a href="/channels/" class="site-button site-button--secondary">Browse channels</a>
     </header>
+
+    <section aria-labelledby="journal-collections" class="journal-collections">
+      <h2 id="journal-collections">Journal collections</h2>
+      {journalCollections.map((collection) => (
+        <div>
+          <p class="label">{collection.section}</p>
+          <h3><a href={`/blog/collections/${collection.id}/`}>{collection.title}</a></h3>
+          <p>{collection.description}</p>
+        </div>
+      ))}
+    </section>
 
     <form class="article-discovery" id="article-discovery" role="search" aria-label="Search and filter articles">
       <div class="article-search-field">
@@ -469,4 +481,11 @@ const blogSchema = {
       grid-template-columns: minmax(0, 1fr);
     }
   }
+</style>
+
+<style>
+  .journal-collections { margin-block: 2rem; padding: 1.5rem; border: 1px solid var(--color-border); border-radius: 0.75rem; background: var(--color-surface); }
+  .journal-collections h2 { margin-bottom: 1rem; }
+  .journal-collections h3 { margin-block: 0.5rem; }
+  .journal-collections a { color: var(--color-accent); text-decoration: underline; }
 </style>

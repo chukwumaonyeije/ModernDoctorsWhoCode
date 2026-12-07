@@ -3816,6 +3816,41 @@
       "canonical": [
         "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/"
       ]
+    },
+    "/blog/collections/ai-through-the-clinical-lens/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/collections/ai-through-the-clinical-lens/"
+      ]
+    },
+    "/tags/constitutional-ai/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/constitutional-ai/"
+      ]
+    },
+    "/blog/ai-through-the-clinical-lens-overview/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/ai-through-the-clinical-lens-overview/"
+      ]
+    },
+    "/blog/teaching-the-machine-to-make-rounds/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/teaching-the-machine-to-make-rounds/"
+      ]
+    },
+    "/tags/rlhf/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/rlhf/"
+      ]
+    },
+    "/tags/physician-developer-reflections/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/physician-developer-reflections/"
+      ]
+    },
+    "/tags/scaling-laws/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/scaling-laws/"
+      ]
     }
   },
   "articles": {
@@ -22083,6 +22118,168 @@
         ],
         "bodyTextHash": "4f3785341f2361c78a44f0cb6ea8e1d500b41ebddb3fe083ac07edc1f71497b9"
       }
+    },
+    "ai-through-the-clinical-lens-overview.mdx": {
+      "id": "ai-through-the-clinical-lens-overview",
+      "route": "/blog/ai-through-the-clinical-lens-overview/",
+      "bodyHash": "ae14cd91d39621c64553f1e79ca6186c44696b8d3d23b332ab494d272af10613",
+      "frontmatter": {
+        "audioUrl": "/audio/ai-through-the-clinical-lens-overview.mp3",
+        "title": "AI Through the Clinical Lens: What Medicine Can Teach Us About Artificial Intelligence",
+        "description": "Introducing a weekly Journal collection that examines artificial intelligence through clinical education, judgment, ethics, and accountability.",
+        "pubDate": "2026-12-07T17:00:00.000Z",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "category": "AI in Medicine",
+        "collection": "ai-through-the-clinical-lens",
+        "tags": [
+          "AI",
+          "Medical Education",
+          "Clinical Judgment",
+          "Physician-Developer Reflections"
+        ],
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/og-default.jpg",
+          "alt": "Doctors Who Code"
+        }
+      },
+      "rendered": {
+        "title": "AI Through the Clinical Lens: What Medicine Can Teach Us About Artificial Intelligence | Doctors Who Code",
+        "description": "Introducing a weekly Journal collection that examines artificial intelligence through clinical education, judgment, ethics, and accountability.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/ai-through-the-clinical-lens-overview/"
+        ],
+        "published": "2026-12-07T17:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/ai-through-the-clinical-lens-overview.png",
+        "audio": [
+          "/audio/ai-through-the-clinical-lens-overview.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/og-default.jpg"
+          }
+        ],
+        "metadata": {
+          "description": "Introducing a weekly Journal collection that examines artificial intelligence through clinical education, judgment, ethics, and accountability.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "AI Through the Clinical Lens: What Medicine Can Teach Us About Artificial Intelligence | Doctors Who Code",
+          "og:description": "Introducing a weekly Journal collection that examines artificial intelligence through clinical education, judgment, ethics, and accountability.",
+          "og:image": "https://www.doctorswhocode.blog/og/ai-through-the-clinical-lens-overview.png",
+          "og:image:alt": "AI Through the Clinical Lens: What Medicine Can Teach Us About Artificial Intelligence | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/ai-through-the-clinical-lens-overview/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "AI Through the Clinical Lens: What Medicine Can Teach Us About Artificial Intelligence | Doctors Who Code",
+          "twitter:description": "Introducing a weekly Journal collection that examines artificial intelligence through clinical education, judgment, ethics, and accountability.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/ai-through-the-clinical-lens-overview.png",
+          "article:published_time": "2026-12-07T17:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "why-the-clinical-lens-matters",
+          "begin-with-teaching-rounds",
+          "the-questions-ahead",
+          "a-collection-of-independent-reflections",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "afe3295aeeb8917964e89f84e50e50f42d6d717e63acb947589cb9fdd274bf6f"
+      }
+    },
+    "teaching-the-machine-to-make-rounds.mdx": {
+      "id": "teaching-the-machine-to-make-rounds",
+      "route": "/blog/teaching-the-machine-to-make-rounds/",
+      "bodyHash": "7e721c02bd6d56ca7346e0e795cfa15c2cf20670e95a5b025121506658c054ae",
+      "frontmatter": {
+        "audioUrl": "/audio/teaching-the-machine-to-make-rounds.mp3",
+        "title": "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence",
+        "description": "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei's vision for AI through the lens of medical education.",
+        "pubDate": "2026-12-07T17:00:00.000Z",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "category": "AI in Medicine",
+        "collection": "ai-through-the-clinical-lens",
+        "tags": [
+          "AI",
+          "RLHF",
+          "Scaling Laws",
+          "AI Alignment",
+          "Constitutional AI",
+          "Medical Education",
+          "Physician-Developer Reflections"
+        ],
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/og-default.jpg",
+          "alt": "Doctors Who Code"
+        }
+      },
+      "rendered": {
+        "title": "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence | Doctors Who Code",
+        "description": "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei's vision for AI through the lens of medical education.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/teaching-the-machine-to-make-rounds/"
+        ],
+        "published": "2026-12-07T17:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/teaching-the-machine-to-make-rounds.png",
+        "audio": [
+          "/audio/teaching-the-machine-to-make-rounds.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/og-default.jpg"
+          }
+        ],
+        "metadata": {
+          "description": "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei's vision for AI through the lens of medical education.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence | Doctors Who Code",
+          "og:description": "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei's vision for AI through the lens of medical education.",
+          "og:image": "https://www.doctorswhocode.blog/og/teaching-the-machine-to-make-rounds.png",
+          "og:image:alt": "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/teaching-the-machine-to-make-rounds/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence | Doctors Who Code",
+          "twitter:description": "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei's vision for AI through the lens of medical education.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/teaching-the-machine-to-make-rounds.png",
+          "article:published_time": "2026-12-07T17:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "the-july-intern",
+          "the-medical-school-phase-pretraining",
+          "dario-amodei-and-the-discovery-of-scaling-laws",
+          "residency-reinforcement-learning-from-human-feedback",
+          "when-the-intern-learns-to-please-the-attending",
+          "constitutional-ai-beyond-the-attending-physician",
+          "the-anatomy-of-ai-training",
+          "the-problem-of-supervising-superhuman-intelligence",
+          "what-this-means-for-physicians-using-ai",
+          "the-attending-physician-remains-responsible",
+          "final-reflection-intelligence-is-not-wisdom",
+          "further-reading",
+          "clinical-context-and-evaluation",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "b6bad3aa815aab275e2bd62e66ab6c4873e1abf786abe2f591b41cc364e39738"
+      }
     }
   },
   "sourceHashes": {
@@ -22504,7 +22701,9 @@
     "/images/posts/pqc-06-the-practices-next-90-days-hero.png": "fb517e2930d1367ac81c1b7275ee189d0c29d6763c73a45b9ceda9c26bfb765d",
     "/slides/post-quantum-security-tldr.html": "dd1c32c7b6811db04eb3e225141313af9b658e4174f88df96f425d90ab4a0dd5",
     "/audio/test-the-ambient-scribe-before-it-touches-the-chart.mp3": "0c176bb368bd5fec294df1cbc44eb6e2cfbdaa1b04d0e7b3e1bc1272862a7055",
-    "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp": "afa51b168c8a7e2d0fec7d0483a2626d9628347ec360a7c6a917fdcda6f1810b"
+    "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp": "afa51b168c8a7e2d0fec7d0483a2626d9628347ec360a7c6a917fdcda6f1810b",
+    "/audio/ai-through-the-clinical-lens-overview.mp3": "a3fbcdeab6b26c68120bdd85dec228541720821c3fddd8df2e1b11853b1a396f",
+    "/audio/teaching-the-machine-to-make-rounds.mp3": "2f610db901ef24bc2b3d0f4e9e10e184efe973207ca1f0b5b366b28a8369ea59"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23147,7 +23346,11 @@
     "/og/pqc-05-what-every-role-can-do-now.png",
     "/og/pqc-06-the-practices-next-90-days.png",
     "/audio/test-the-ambient-scribe-before-it-touches-the-chart.mp3",
-    "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp"
+    "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp",
+    "/audio/ai-through-the-clinical-lens-overview.mp3",
+    "/audio/teaching-the-machine-to-make-rounds.mp3",
+    "/og/ai-through-the-clinical-lens-overview.png",
+    "/og/teaching-the-machine-to-make-rounds.png"
   ],
   "redirects": [
     {
@@ -24366,6 +24569,16 @@
       "title": "Test the Ambient Scribe Before It Touches the Chart",
       "description": "A Lancet Digital Health review found just four randomized trials among 52 ambient scribe studies. Here&apos;s how I&apos;d turn its REDI-ADS checklist into a clinic pilot.",
       "published": "Sun, 06 Dec 2026 00:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/ai-through-the-clinical-lens-overview/": {
+      "title": "AI Through the Clinical Lens: What Medicine Can Teach Us About Artificial Intelligence",
+      "description": "Introducing a weekly Journal collection that examines artificial intelligence through clinical education, judgment, ethics, and accountability.",
+      "published": "Mon, 07 Dec 2026 17:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/teaching-the-machine-to-make-rounds/": {
+      "title": "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence",
+      "description": "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei&apos;s vision for AI through the lens of medical education.",
+      "published": "Mon, 07 Dec 2026 17:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25125,6 +25338,13 @@
     "https://www.doctorswhocode.blog/tags/healthcare-teams/",
     "https://www.doctorswhocode.blog/tags/post-quantum-cryptography/",
     "https://www.doctorswhocode.blog/tags/post-quantum-security-for-healthcare-teams/",
-    "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/"
+    "https://www.doctorswhocode.blog/blog/test-the-ambient-scribe-before-it-touches-the-chart/",
+    "https://www.doctorswhocode.blog/blog/ai-through-the-clinical-lens-overview/",
+    "https://www.doctorswhocode.blog/blog/collections/ai-through-the-clinical-lens/",
+    "https://www.doctorswhocode.blog/blog/teaching-the-machine-to-make-rounds/",
+    "https://www.doctorswhocode.blog/tags/constitutional-ai/",
+    "https://www.doctorswhocode.blog/tags/physician-developer-reflections/",
+    "https://www.doctorswhocode.blog/tags/rlhf/",
+    "https://www.doctorswhocode.blog/tags/scaling-laws/"
   ]
 }

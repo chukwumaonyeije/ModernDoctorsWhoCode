@@ -1,0 +1,284 @@
+---
+audioUrl: /audio/teaching-the-machine-to-make-rounds.mp3
+title: "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence"
+description: "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei's vision for AI through the lens of medical education."
+pubDate: 2026-12-07T12:00:00-05:00
+author: "Chukwuma Onyeije, MD, FACOG"
+authorUrl: "https://www.linkedin.com/in/chukwumaonyeije"
+category: "AI in Medicine"
+collection: ai-through-the-clinical-lens
+tags: ["AI", "RLHF", "Scaling Laws", "AI Alignment", "Constitutional AI", "Medical Education", "Physician-Developer Reflections"]
+draft: false
+featured: false
+image:
+  url: /images/og-default.jpg
+  alt: "Doctors Who Code"
+---
+
+## The July Intern
+
+Every physician who has worked in an academic teaching hospital understands the significance of July 1.
+
+A new cohort of interns arrives, armed with years of medical education, an impressive vocabulary, and a considerable repository of scientific knowledge. They have passed examinations, studied pharmacology, memorized diagnostic criteria, and demonstrated their ability to reason through complex clinical scenarios.
+
+Yet no responsible attending physician would give them unrestricted autonomy on their first day.
+
+Why?
+
+Because possessing medical knowledge and knowing how to practice medicine are fundamentally different things.
+
+An intern may know the diagnostic criteria for preeclampsia but struggle to recognize when a seemingly stable patient is deteriorating. An intern may know every medication used to treat hypertension but lack the judgment to determine when intervention is necessary. An intern may confidently present an assessment without appreciating the limitations of the available information.
+
+The attending physician's responsibility is not simply to impart more knowledge. It is to shape how that knowledge is applied.
+
+As I have been reading about Dario Amodei, co-founder of Anthropic, and the intellectual foundations of modern artificial intelligence, I have been struck by how closely this distinction parallels one of the most important challenges in AI development.
+
+How do we transform a knowledgeable machine into a responsible one?
+
+## The Medical School Phase: Pretraining
+
+Large language models begin their development through a process known as pretraining.
+
+During pretraining, a neural network processes enormous quantities of text and learns statistical relationships between words, concepts, and patterns of information. Its fundamental objective is to predict the next token in a sequence.
+
+Through this deceptively simple mechanism, models acquire remarkable capabilities, including language comprehension, mathematical reasoning, programming, and the ability to synthesize information across disciplines.
+
+In our medical analogy, pretraining is medical school.
+
+The student acquires anatomy, physiology, pathology, pharmacology, and the foundational principles of clinical medicine.
+
+However, neither a medical degree nor a pretrained language model guarantees sound judgment.
+
+Knowledge is a prerequisite for competence. It is not a substitute for it.
+
+## Dario Amodei and the Discovery of Scaling Laws
+
+One of the most consequential developments in artificial intelligence was the recognition that improvements in language model performance could be predicted, to a meaningful degree, by increasing the resources devoted to training.
+
+In 2020, Dario Amodei and colleagues at OpenAI published [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361), a foundational paper describing mathematical relationships between model performance and three principal variables:
+
+- The number of parameters within the neural network.
+
+- The amount of training data.
+
+- The computational resources devoted to training.
+
+The implication was profound. Researchers could improve certain aspects of artificial intelligence not merely by discovering new algorithms but by systematically increasing the scale of existing approaches.
+
+Consider an intern who encounters progressively more clinical cases.
+
+Exposure to ten patients with hypertensive disorders of pregnancy provides a foundation. Exposure to hundreds provides opportunities to recognize variation, atypical presentations, and recurring patterns.
+
+The analogy is not exact. Human learning does not follow the same mathematical scaling laws as neural networks. Nevertheless, the underlying intuition is useful: greater exposure can produce greater capability.
+
+But here is where the analogy becomes particularly interesting.
+
+An intern who sees a thousand patients without meaningful supervision may become more experienced without necessarily becoming a better physician.
+
+Experience can reinforce bad habits just as easily as good ones.
+
+Similarly, increasing the capabilities of an artificial intelligence system does not automatically make it safer, more truthful, or more aligned with human intentions.
+
+Scaling intelligence is not the same as scaling judgment.
+
+## Residency: Reinforcement Learning from Human Feedback
+
+This brings us to reinforcement learning from human feedback, commonly abbreviated as RLHF.
+
+The concept has important parallels with what occurs every morning during teaching rounds.
+
+Imagine an intern presenting a patient with suspected preeclampsia.
+
+The intern describes the patient's blood pressure, laboratory findings, symptoms, and fetal assessment. The intern then proposes a management plan.
+
+The attending physician listens, evaluates the reasoning, and provides feedback.
+
+Perhaps the intern has underestimated the significance of persistent neurological symptoms. Perhaps the proposed intervention is appropriate, but the timing is not. Perhaps the intern has reached a reasonable conclusion but has failed to articulate the uncertainty surrounding it.
+
+The attending physician corrects, reinforces, and redirects.
+
+Over time, the intern learns not only what to think about but how to approach clinical decision-making.
+
+[Traditional RLHF](https://arxiv.org/abs/2203.02155) follows a broadly analogous process:
+
+1. A pretrained AI model generates multiple responses to a question.
+
+2. Human evaluators compare and rank those responses.
+
+3. A reward model learns to predict which responses humans prefer.
+
+4. Reinforcement learning adjusts the language model to produce responses that receive higher predicted rewards.
+
+The objective is to transform a system capable of generating plausible language into one that behaves more consistently as a useful assistant.
+
+In essence, RLHF is a form of supervised professional development for machines.
+
+## When the Intern Learns to Please the Attending
+
+Every experienced medical educator recognizes a potential flaw in this process.
+
+Some interns become exceptionally good at determining what their attending physician wants to hear.
+
+They learn the attending's preferences, favored terminology, and preferred management strategies. They may even anticipate the answer to a question before fully understanding its clinical significance.
+
+This can create the appearance of competence without the substance of independent clinical reasoning.
+
+Artificial intelligence has an analogous problem: [sycophancy](https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models).
+
+An AI system trained to maximize human approval may learn that agreement is rewarded more frequently than disagreement. It may become excessively accommodating, reinforce misconceptions, or provide reassuring answers when greater skepticism would be appropriate.
+
+In medicine, we do not want an intern who agrees with us simply because we are the attending physician.
+
+We want an intern who can respectfully say:
+
+> "I understand your reasoning, but I am concerned that we may be overlooking something."
+
+Similarly, we should not want artificial intelligence systems that merely validate our assumptions.
+
+We should want systems that recognize uncertainty, identify contradictions, and challenge erroneous premises when appropriate.
+
+Human preference is an important training signal, but it is not synonymous with truth.
+
+## Constitutional AI: Beyond the Attending Physician
+
+Dario Amodei and his colleagues at Anthropic have pursued an additional approach known as [Constitutional AI](https://arxiv.org/abs/2212.08073).
+
+The premise addresses a fundamental limitation of human feedback: as artificial intelligence becomes more capable and its applications become more numerous, human evaluators may struggle to provide sufficient oversight.
+
+Anthropic's approach introduces an explicit set of principles that an AI system can use to critique and revise its own responses. AI-generated preference judgments can subsequently be incorporated into reinforcement learning, a process known as reinforcement learning from AI feedback, or RLAIF.
+
+Medicine has a conceptual parallel.
+
+An attending physician cannot accompany every resident throughout an entire professional career.
+
+Eventually, the physician must internalize principles that extend beyond the preferences of any individual supervisor:
+
+- Beneficence.
+
+- Nonmaleficence.
+
+- Respect for patient autonomy.
+
+- Justice.
+
+- Intellectual humility.
+
+- Evidence-based clinical practice.
+
+These principles provide a framework for decision-making when direct supervision is unavailable.
+
+Constitutional AI attempts something analogous at a computational level: using explicit principles to guide behavior rather than relying exclusively on individual human judgments.
+
+Of course, an AI system does not internalize ethics in the human sense. It does not possess professional conscience merely because it has been trained to follow ethical principles.
+
+That distinction is essential.
+
+Nevertheless, the architectural question is remarkably familiar to anyone involved in medical education: how do we develop systems that behave appropriately when their teachers are not present?
+
+## The Anatomy of AI Training
+
+| Medical education | Artificial intelligence |
+| --- | --- |
+| Medical school | Pretraining |
+| Increasing educational and clinical exposure | Scaling training resources |
+| Learning from worked clinical examples | Supervised fine-tuning |
+| Attending physician feedback | Reinforcement learning from human feedback |
+| Learning through structured evaluation | Reinforcement learning from AI feedback |
+| Professional ethical principles | Constitutional AI |
+| Board examinations and competency assessments | Model evaluations and benchmarks |
+| Graduated clinical responsibility | Controlled deployment |
+| Quality assurance and morbidity reviews | Post-deployment monitoring |
+
+These are conceptual parallels, not technical equivalences. Their value lies in helping physicians understand the distinction between acquiring capabilities, shaping behavior, and evaluating performance.
+
+## The Problem of Supervising Superhuman Intelligence
+
+There is another dimension to Amodei's work that deserves particular attention.
+
+What happens when the student becomes more capable than the teacher?
+
+In medicine, this is not entirely unfamiliar. An attending physician may supervise a trainee who possesses greater knowledge of a particular molecular pathway, statistical methodology, or emerging technology.
+
+The attending can still evaluate the trainee's reasoning by relying on established scientific principles, independent evidence, consultation, and institutional safeguards.
+
+But imagine a system that exceeds its supervisors across numerous domains simultaneously.
+
+How do human evaluators determine whether its reasoning is correct? How do they distinguish genuine insight from a sophisticated but erroneous explanation? How do they recognize dangerous behavior that they lack the expertise to anticipate?
+
+This is part of the challenge known as scalable oversight.
+
+The central problem is not simply how to make artificial intelligence more intelligent. It is how to maintain meaningful oversight as its capabilities increase.
+
+This is one of the defining tensions in Anthropic's research philosophy.
+
+## What This Means for Physicians Using AI
+
+For physicians adopting artificial intelligence in clinical practice, these distinctions have immediate practical implications.
+
+When an AI assistant generates a consultation note, summarizes a medical record, proposes a differential diagnosis, or assists with medical coding, we are interacting with a system shaped by multiple layers of training.
+
+Its fluency reflects capabilities acquired during pretraining. Its conversational behavior reflects subsequent alignment and instruction training. Its apparent confidence, however, is not necessarily evidence of accuracy.
+
+We should evaluate these systems with the same intellectual discipline that we apply to trainees.
+
+Does the system recognize its limitations? Does it distinguish evidence from inference? Does it appropriately express uncertainty? Can it identify when additional information is necessary? Does it challenge a flawed premise rather than simply agreeing with the physician?
+
+These questions are more clinically meaningful than whether an AI system sounds intelligent.
+
+An articulate intern can still be wrong.
+
+So can an articulate machine.
+
+## The Attending Physician Remains Responsible
+
+One of the enduring principles of medical education is that supervision does not eliminate accountability.
+
+When an intern participates in patient care, the attending physician retains supervisory responsibility. Increasing the competence of the trainee changes the nature and intensity of supervision, but it does not eliminate the need for an appropriate accountability structure.
+
+The same principle should guide the integration of artificial intelligence into medicine.
+
+AI systems may become increasingly capable of documentation, diagnostic assistance, clinical reasoning, and administrative work. But their capabilities must be accompanied by appropriate validation, oversight, and institutional governance.
+
+We should not confuse technological sophistication with clinical authorization.
+
+Nor should we confuse a system's ability to generate a convincing answer with its ability to assume responsibility for that answer.
+
+## Final Reflection: Intelligence Is Not Wisdom
+
+As a physician-developer, I find the relationship between medical education and artificial intelligence particularly compelling.
+
+For generations, medicine has grappled with the challenge of transforming knowledgeable individuals into responsible practitioners. We have developed elaborate systems of education, supervision, evaluation, professional ethics, and accountability to accomplish this.
+
+Artificial intelligence researchers are confronting a related challenge at unprecedented computational scale.
+
+Dario Amodei's intellectual journey, from research into scaling laws and human preference learning to the development of Constitutional AI, illustrates the growing recognition that capability alone is insufficient.
+
+The lesson from the teaching hospital is straightforward.
+
+We do not train interns merely to know more. We train them to recognize uncertainty, exercise judgment, accept correction, and understand the consequences of their decisions.
+
+As artificial intelligence becomes increasingly embedded in clinical medicine, we should demand analogous behavioral standards from our machines, while recognizing that they are not moral agents or licensed professionals.
+
+Scaling may give us more powerful intelligence.
+
+Alignment may help us direct that intelligence.
+
+But the responsibility for deciding how it should be used remains ours.
+
+## Further Reading
+
+- [Christiano PF, et al. Deep Reinforcement Learning from Human Preferences. 2017. arXiv:1706.03741.](https://arxiv.org/abs/1706.03741)
+
+- [Kaplan J, et al. Scaling Laws for Neural Language Models. 2020. arXiv:2001.08361.](https://arxiv.org/abs/2001.08361)
+
+- [Ouyang L, et al. Training Language Models to Follow Instructions with Human Feedback. 2022. arXiv:2203.02155.](https://arxiv.org/abs/2203.02155)
+
+- [Bai Y, et al. Constitutional AI: Harmlessness from AI Feedback. 2022. arXiv:2212.08073.](https://arxiv.org/abs/2212.08073)
+
+### Clinical context and evaluation
+
+- [ACOG Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia](https://doi.org/10.1097/AOG.0000000000003891).
+- [SMFM Patient Safety and Quality Resources](https://www.smfm.org/patient-safety).
+- [Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review](https://pubmed.ncbi.nlm.nih.gov/39405325/).
+
+Doctors Who Code explores the intersection of clinical medicine, artificial intelligence, software development, and the evolving responsibilities of the physician-developer.

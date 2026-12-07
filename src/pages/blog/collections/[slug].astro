@@ -1,0 +1,61 @@
+---
+import { getCollection } from 'astro:content';
+import { journalCollections } from '../../../data/journal-collections';
+import { getReadingMetadata, sortBlogPosts } from '../../../utils/blog';
+import { SITE_URL } from '../../../consts';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import PostCard from '../../../components/PostCard.astro';
+
+export function getStaticPaths() {
+  return journalCollections.map((collection) => ({ params: { slug: collection.id }, props: { collection } }));
+}
+const { collection } = Astro.props;
+const posts = await getCollection('blog', ({ data }) => !data.draft && data.collection === collection.id);
+const overview = posts.find((post) => post.id === collection.overview);
+if (!overview) throw new Error(`Journal collection ${collection.id} requires a published overview.`);
+const essays = sortBlogPosts(posts.filter((post) => post.id !== collection.overview));
+const canonical = `${SITE_URL}/blog/collections/${collection.id}/`;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: collection.title,
+  description: collection.description,
+  url: canonical,
+  isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/blog#blog` },
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: [overview, ...essays].map((post, index) => ({
+      '@type': 'ListItem', position: index + 1, name: post.data.title, url: `${SITE_URL}/blog/${post.id}/`,
+    })),
+  },
+};
+---
+<BaseLayout title={collection.title} description={collection.description} canonical={canonical} articleSchema={schema}>
+  <div class="page-shell collection-page">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Journal', href: '/blog/' }, { label: collection.title }]} />
+    <header>
+      <p class="label">{collection.section}</p>
+      <h1>{collection.title}</h1>
+      <p class="lede-copy">{collection.description}</p>
+      <p>Independent essays, with one anchor article planned each week. Read in any order.</p>
+      <a class="site-button" href={`/blog/${overview.id}/`}>Read the collection overview</a>
+    </header>
+    <section aria-labelledby="published-essays">
+      <h2 id="published-essays">Published essays</h2>
+      <div class="collection-grid">
+        {essays.map((post) => <PostCard {...post.data} slug={post.id} readingTime={getReadingMetadata(post).readingTime} />)}
+      </div>
+    </section>
+    <p>More essays are in development. Explore the planned topics in the <a href={`/blog/${overview.id}/#the-questions-ahead`}>collection overview</a>.</p>
+  </div>
+</BaseLayout>
+<style>
+  .collection-page { padding-block: var(--space-section, 3rem); }
+  header { max-width: 70ch; margin-block: 2rem 3rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.15; overflow-wrap: anywhere; }
+  header p { margin-block: 1rem; }
+  section { margin-block: 2rem; }
+  h2 { margin-bottom: 1rem; }
+  .collection-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem; }
+</style>
