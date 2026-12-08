@@ -3851,6 +3851,26 @@
       "canonical": [
         "https://www.doctorswhocode.blog/tags/scaling-laws/"
       ]
+    },
+    "/blog/i-stopped-using-my-ai-agent-it-kept-running/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/i-stopped-using-my-ai-agent-it-kept-running/"
+      ]
+    },
+    "/tags/buzz/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/buzz/"
+      ]
+    },
+    "/tags/self-hosting/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/self-hosting/"
+      ]
+    },
+    "/tags/software-maintenance/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/software-maintenance/"
+      ]
     }
   },
   "articles": {
@@ -22280,6 +22300,82 @@
         ],
         "bodyTextHash": "b6bad3aa815aab275e2bd62e66ab6c4873e1abf786abe2f591b41cc364e39738"
       }
+    },
+    "i-stopped-using-my-ai-agent-it-kept-running.mdx": {
+      "id": "i-stopped-using-my-ai-agent-it-kept-running",
+      "route": "/blog/i-stopped-using-my-ai-agent-it-kept-running/",
+      "bodyHash": "5e331c527abbc190cab5d0b1088b610ecdbc11a32bb47920998a08fd0438d80f",
+      "frontmatter": {
+        "audioUrl": "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3",
+        "title": "I Stopped Using My AI Agent. It Kept Running.",
+        "description": "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires.",
+        "pubDate": "2026-12-07",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "category": "Technology",
+        "tags": [
+          "agentic AI",
+          "Buzz",
+          "self-hosting",
+          "software maintenance"
+        ],
+        "draft": false,
+        "featured": false,
+        "readingTime": 6,
+        "image": {
+          "url": "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png",
+          "alt": "One disconnected server module beside two illuminated modules that remain connected, with an archive case nearby."
+        }
+      },
+      "rendered": {
+        "title": "I Stopped Using My AI Agent. It Kept Running. | Doctors Who Code",
+        "description": "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/i-stopped-using-my-ai-agent-it-kept-running/"
+        ],
+        "published": "2026-12-07T00:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/i-stopped-using-my-ai-agent-it-kept-running.png",
+        "audio": [
+          "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "I Stopped Using My AI Agent. It Kept Running. | Doctors Who Code",
+          "og:description": "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires.",
+          "og:image": "https://www.doctorswhocode.blog/og/i-stopped-using-my-ai-agent-it-kept-running.png",
+          "og:image:alt": "I Stopped Using My AI Agent. It Kept Running. | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/i-stopped-using-my-ai-agent-it-kept-running/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "I Stopped Using My AI Agent. It Kept Running. | Doctors Who Code",
+          "twitter:description": "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/i-stopped-using-my-ai-agent-it-kept-running.png",
+          "article:published_time": "2026-12-07T00:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "start-with-what-must-survive",
+          "the-hosting-savings-were-zero",
+          "an-unused-system-can-still-contain-useful-work",
+          "make-the-first-shutdown-reversible",
+          "prove-what-stayed-alive",
+          "give-the-experiment-an-ending",
+          "share-heading"
+        ],
+        "bodyTextHash": "b87e1ff12d08c6dc4f4b4190c7d4679e95d29841b14a45c533239373aa473550"
+      }
     }
   },
   "sourceHashes": {
@@ -22703,7 +22799,9 @@
     "/audio/test-the-ambient-scribe-before-it-touches-the-chart.mp3": "0c176bb368bd5fec294df1cbc44eb6e2cfbdaa1b04d0e7b3e1bc1272862a7055",
     "/images/posts/test-the-ambient-scribe-before-it-touches-the-chart-hero.webp": "afa51b168c8a7e2d0fec7d0483a2626d9628347ec360a7c6a917fdcda6f1810b",
     "/audio/ai-through-the-clinical-lens-overview.mp3": "a3fbcdeab6b26c68120bdd85dec228541720821c3fddd8df2e1b11853b1a396f",
-    "/audio/teaching-the-machine-to-make-rounds.mp3": "2f610db901ef24bc2b3d0f4e9e10e184efe973207ca1f0b5b366b28a8369ea59"
+    "/audio/teaching-the-machine-to-make-rounds.mp3": "2f610db901ef24bc2b3d0f4e9e10e184efe973207ca1f0b5b366b28a8369ea59",
+    "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png": "40c8e7dc9d43cb78a55826a1ff0ddc302f5fc99a7bf33a68bdcb9679f106edd4",
+    "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3": "9c5d438f81783c1a94ab2541aea4db9207bebcd2275dd95873ac4e285e775619"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23350,7 +23448,10 @@
     "/audio/ai-through-the-clinical-lens-overview.mp3",
     "/audio/teaching-the-machine-to-make-rounds.mp3",
     "/og/ai-through-the-clinical-lens-overview.png",
-    "/og/teaching-the-machine-to-make-rounds.png"
+    "/og/teaching-the-machine-to-make-rounds.png",
+    "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3",
+    "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png",
+    "/og/i-stopped-using-my-ai-agent-it-kept-running.png"
   ],
   "redirects": [
     {
@@ -24579,6 +24680,11 @@
       "title": "Teaching the Machine to Make Rounds: What Training Medical Interns Reveals About Artificial Intelligence",
       "description": "Understanding scaling laws, reinforcement learning from human feedback, and Dario Amodei&apos;s vision for AI through the lens of medical education.",
       "published": "Mon, 07 Dec 2026 17:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/i-stopped-using-my-ai-agent-it-kept-running/": {
+      "title": "I Stopped Using My AI Agent. It Kept Running.",
+      "description": "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires.",
+      "published": "Mon, 07 Dec 2026 00:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25345,6 +25451,10 @@
     "https://www.doctorswhocode.blog/tags/constitutional-ai/",
     "https://www.doctorswhocode.blog/tags/physician-developer-reflections/",
     "https://www.doctorswhocode.blog/tags/rlhf/",
-    "https://www.doctorswhocode.blog/tags/scaling-laws/"
+    "https://www.doctorswhocode.blog/tags/scaling-laws/",
+    "https://www.doctorswhocode.blog/blog/i-stopped-using-my-ai-agent-it-kept-running/",
+    "https://www.doctorswhocode.blog/tags/buzz/",
+    "https://www.doctorswhocode.blog/tags/self-hosting/",
+    "https://www.doctorswhocode.blog/tags/software-maintenance/"
   ]
 }

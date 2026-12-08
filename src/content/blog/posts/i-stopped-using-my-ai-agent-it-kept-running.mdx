@@ -1,0 +1,104 @@
+---
+audioUrl: /audio/i-stopped-using-my-ai-agent-it-kept-running.mp3
+title: "I Stopped Using My AI Agent. It Kept Running."
+description: "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires."
+pubDate: "2026-12-07"
+author: "Chukwuma Onyeije, MD, FACOG"
+authorUrl: "https://www.linkedin.com/in/chukwumaonyeije"
+category: "Technology"
+tags: ["agentic AI", "Buzz", "self-hosting", "software maintenance"]
+draft: false
+featured: false
+readingTime: 6
+image:
+  url: "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png"
+  alt: "One disconnected server module beside two illuminated modules that remain connected, with an archive case nearby."
+---
+
+*An unused agent still has infrastructure, credentials, and an owner. Retiring Buzz made me account for all three.*
+
+The Hostinger dashboard showed Buzz running. I had barely used it beyond setup and experiments. Months later, the server was still doing exactly what I had configured it to do.
+
+I wanted to shut it down. I also needed Hermes, the agent system I actively use, to keep working. They shared the same virtual server.
+
+That detail changed the job. Before I could retire one system, I had to understand what kept the other alive.
+
+I had installed Buzz during the enthusiasm surrounding agentic tools. I created agents, tested responses, repaired authentication, and explored a content workflow. My setup notes recorded an unpublished pilot.
+
+The system worked. It never became part of my regular work.
+
+Between clinical responsibilities and the software I actually maintain, I have a limited budget for attention. An experiment needs a decision: integrate it, maintain it for a defined purpose, or retire it. Leaving it running postpones that decision while preserving the responsibility.
+
+## Start with what must survive
+
+My first task was to map the shared infrastructure. Canceling the server would take Hermes down with Buzz.
+
+The application dashboard showed one Hermes deployment. A direct inventory of the running containers, the isolated environments hosting these services, revealed a second Hermes container supporting the desktop connection. Both depended on the same persistent data and a locally pinned image.
+
+The dashboard had shown me part of the system. The container inventory showed me dependencies I needed to preserve.
+
+I wrote down the boundary: keep both Hermes containers, their data and image, and the shared routing service. Retire the Buzz agents, application services, and storage that belonged exclusively to Buzz.
+
+That became my shutdown contract. I could name what should disappear and what had to remain available.
+
+## The hosting savings were zero
+
+I reviewed the subscriptions before changing any renewal settings. Hostinger listed no separate Buzz subscription. The recurring charge was the shared virtual server, at $24.49 per month when I checked.
+
+Hermes still needed that server. Removing Buzz saved nothing on hosting under the existing plan.
+
+That number belongs in the record. A smaller container inventory does not automatically produce a smaller bill. Retirement can reduce maintenance and access obligations while leaving a shared charge intact.
+
+Model access required a separate investigation. The two server-side Buzz agents shared an OpenAI key; the main Hermes container used OpenRouter. That difference helped trace the credential, but it did not establish whether another application also depended on it.
+
+The provider dashboard supplied an exact match: a credential named Buzz Platform Key. It showed last use in August and $0.00 in monthly spend. I revoked that key and verified that requests using it were rejected, leaving the other application keys intact.
+
+Stopping the application, checking the bill, and revoking access were three separate tasks. Each needed its own evidence.
+
+## An unused system can still contain useful work
+
+The public Buzz page described an empty community. My earlier setup records documented conversations, agent configuration, and draft content. An empty public page could not tell me whether the installation held anything worth keeping.
+
+I stopped Buzz and archived its server configuration, workspaces, database, and media. After closing the Windows application and its child processes, I created a separate archive of its local data.
+
+I checked that both archives could be listed and recorded their checksums. A checksum gives me a reference for detecting a changed copy. Listing an archive establishes readability; neither check substitutes for restoring the system and proving it works.
+
+The archives also contained credentials. I treated them as sensitive operational records, kept apart from the public article and my knowledge vault. The retirement note needed an archive location, not a copy of its secrets.
+
+## Make the first shutdown reversible
+
+I stopped the Buzz containers and explicitly disabled their restart policies. I kept the original resources in place during verification, then removed them after the downloaded server archive matched its recorded checksum.
+
+A stopped service can return if its restart behavior remains configured. For future retirements, I would also make scheduled jobs, deployment definitions, local startup behavior, and incoming triggers explicit items in the shutdown contract.
+
+I uninstalled the Windows application, cleared the residual data I had archived, and removed the dedicated Buzz DNS record. I removed Buzz from my phone as well. The parent website's records, shared server, and routing service remained intact.
+
+The cleanup had a defined scope. I could name the affected containers. I did not need to reboot the VPS or run a broad Docker cleanup to finish it.
+
+## Prove what stayed alive
+
+Before stopping Buzz, I established a Hermes baseline. Its gateway was running, its desktop backend returned HTTP 200, and its public browser terminal required authentication.
+
+After the shutdown, those checks returned the same results. Both Hermes containers retained their original start times. Buzz's public route returned HTTP 404 while DNS was still cached.
+
+Those observations supported a specific claim: the shutdown did not restart Hermes, and the checked services remained available. I did not run a new conversational test during that maintenance session. Service availability and a completed agent conversation are different checks.
+
+After cleanup, only the two Hermes containers and the routing service remained on the server. Buzz's exclusive volumes and networks were gone. Its hostname returned NXDOMAIN from the authoritative DNS server, confirming that the hostname no longer existed there, and the retired API key returned an authentication rejection.
+
+That was the evidence behind calling the retirement complete on the installations I checked.
+
+## Give the experiment an ending
+
+For the next agentic installation I retire, I will use the same sequence:
+
+1. **Name what must continue.** Establish a baseline for the services that share infrastructure with the retiring system.
+2. **Map the dependencies.** Account for containers, storage, credentials, integrations, and recurring charges.
+3. **Preserve useful work.** Verify the archive and record whether a restoration test was performed.
+4. **Stop the agents.** Disable automatic restart and check the mechanisms that could launch them again.
+5. **Check the surviving services.** Compare their behavior with the baseline.
+6. **Remove exclusive resources.** Revoke dedicated access and remove the infrastructure that belongs only to the retired system.
+7. **Record the outcome.** State what was removed, what remains, what still costs money, and what was not tested.
+
+Buzz gave me an experiment. Retiring it gave me a repeatable maintenance procedure and a clearer account of the systems I still own.
+
+Every agent I leave running remains my responsibility. That responsibility ends with a verified shutdown.
