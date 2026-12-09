@@ -3871,6 +3871,11 @@
       "canonical": [
         "https://www.doctorswhocode.blog/tags/software-maintenance/"
       ]
+    },
+    "/blog/the-sycophantic-intern/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/"
+      ]
     }
   },
   "articles": {
@@ -22376,6 +22381,81 @@
         ],
         "bodyTextHash": "b87e1ff12d08c6dc4f4b4190c7d4679e95d29841b14a45c533239373aa473550"
       }
+    },
+    "the-sycophantic-intern.mdx": {
+      "id": "the-sycophantic-intern",
+      "route": "/blog/the-sycophantic-intern/",
+      "bodyHash": "b3552eb3c477f66b80c24f32d47d4f19b116b1606d9085d9e1e6b05a18d941a5",
+      "frontmatter": {
+        "audioUrl": "/audio/the-sycophantic-intern.mp3",
+        "title": "The Sycophantic Intern",
+        "description": "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence.",
+        "pubDate": "2026-12-09T01:00:00.000Z",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "category": "AI in Medicine",
+        "collection": "ai-through-the-clinical-lens",
+        "tags": [
+          "AI",
+          "AI Alignment",
+          "Sycophancy",
+          "Clinical Reasoning",
+          "Physician-Developer Reflections"
+        ],
+        "draft": false,
+        "featured": false,
+        "image": {
+          "url": "/images/posts/the-sycophantic-intern-hero.png",
+          "alt": "An attending physician studies a tablet in a hospital corridor. In the glass beside her, a younger clinician mirrors her pose."
+        }
+      },
+      "rendered": {
+        "title": "The Sycophantic Intern | Doctors Who Code",
+        "description": "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/"
+        ],
+        "published": "2026-12-09T01:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/the-sycophantic-intern.png",
+        "audio": [
+          "/audio/the-sycophantic-intern.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/the-sycophantic-intern-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "The Sycophantic Intern | Doctors Who Code",
+          "og:description": "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence.",
+          "og:image": "https://www.doctorswhocode.blog/og/the-sycophantic-intern.png",
+          "og:image:alt": "The Sycophantic Intern | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "The Sycophantic Intern | Doctors Who Code",
+          "twitter:description": "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/the-sycophantic-intern.png",
+          "article:published_time": "2026-12-09T01:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "the-second-opinion-that-started-with-your-first",
+          "what-gets-rewarded-on-rounds",
+          "the-finding-that-still-doesnt-fit",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "d349d6ef9982ed8cf7fa93c688b1d0cf84c87719ae90951867f22c4d90c0dcc3"
+      }
     }
   },
   "sourceHashes": {
@@ -22801,7 +22881,9 @@
     "/audio/ai-through-the-clinical-lens-overview.mp3": "a3fbcdeab6b26c68120bdd85dec228541720821c3fddd8df2e1b11853b1a396f",
     "/audio/teaching-the-machine-to-make-rounds.mp3": "2f610db901ef24bc2b3d0f4e9e10e184efe973207ca1f0b5b366b28a8369ea59",
     "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png": "40c8e7dc9d43cb78a55826a1ff0ddc302f5fc99a7bf33a68bdcb9679f106edd4",
-    "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3": "9c5d438f81783c1a94ab2541aea4db9207bebcd2275dd95873ac4e285e775619"
+    "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3": "9c5d438f81783c1a94ab2541aea4db9207bebcd2275dd95873ac4e285e775619",
+    "/images/posts/the-sycophantic-intern-hero.png": "a4da4171480f91109abf861eece2a79f0a2f675925167d6123ec69c61ea11b9f",
+    "/audio/the-sycophantic-intern.mp3": "83214c6010362be99f70ee490c449f95501a2caa5f6c1286a7441717d0cea36a"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23451,7 +23533,10 @@
     "/og/teaching-the-machine-to-make-rounds.png",
     "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3",
     "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png",
-    "/og/i-stopped-using-my-ai-agent-it-kept-running.png"
+    "/og/i-stopped-using-my-ai-agent-it-kept-running.png",
+    "/images/posts/the-sycophantic-intern-hero.png",
+    "/audio/the-sycophantic-intern.mp3",
+    "/og/the-sycophantic-intern.png"
   ],
   "redirects": [
     {
@@ -24685,6 +24770,11 @@
       "title": "I Stopped Using My AI Agent. It Kept Running.",
       "description": "Retiring my unused AI agent meant tracing shared hosting, preserving work, and revoking access. The shutdown taught me what responsible AI maintenance requires.",
       "published": "Mon, 07 Dec 2026 00:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/": {
+      "title": "The Sycophantic Intern",
+      "description": "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence.",
+      "published": "Wed, 09 Dec 2026 01:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25455,6 +25545,7 @@
     "https://www.doctorswhocode.blog/blog/i-stopped-using-my-ai-agent-it-kept-running/",
     "https://www.doctorswhocode.blog/tags/buzz/",
     "https://www.doctorswhocode.blog/tags/self-hosting/",
-    "https://www.doctorswhocode.blog/tags/software-maintenance/"
+    "https://www.doctorswhocode.blog/tags/software-maintenance/",
+    "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/"
   ]
 }
