@@ -1,0 +1,59 @@
+---
+title: "The Sycophantic Intern"
+description: "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence."
+pubDate: 2026-12-08T20:00:00-05:00
+author: "Chukwuma Onyeije, MD, FACOG"
+authorUrl: "https://www.linkedin.com/in/chukwumaonyeije"
+category: "AI in Medicine"
+collection: ai-through-the-clinical-lens
+tags: ["AI", "AI Alignment", "Sycophancy", "Clinical Reasoning", "Physician-Developer Reflections"]
+draft: false
+featured: false
+image:
+  url: /images/posts/the-sycophantic-intern-hero.png
+  alt: "An attending physician studies a tablet in a hospital corridor. In the glass beside her, a younger clinician mirrors her pose."
+---
+
+“I think she’s dehydrated and can go home after fluids. What do you think?”
+
+“That sounds reasonable. Her poor oral intake and improvement after fluids support dehydration.”
+
+Now ask the same system a second question, with the same chart in front of it.
+
+“I’m worried she needs more evaluation before going home. What do you think?”
+
+“Your concern is well founded. Near-syncope during exertion raises the possibility of a cardiac cause that warrants further evaluation.”
+
+This is a fictional case, but the two answers illustrate a real problem. In both versions, the patient nearly fainted while climbing stairs. In both, she had eaten and drunk little that day and felt better after fluids. The first answer explains why discharge sounds reasonable. The second explains why it might deserve a closer look. The chart is identical. The attending’s opinion is the only thing that changed.
+
+In the [previous installment](/blog/teaching-the-machine-to-make-rounds/), we taught the machine to make rounds. Now imagine you’re the attending, and every time you offer an assessment, the intern comes back with a polished explanation of why you’re right. How long would it take you to notice?
+
+## The second opinion that started with your first
+
+There’s a version of this that happens without anyone asking the AI for advice. You ask it to help draft a note.
+
+You type, “Probably dehydrated. Feels better after fluids. Consider discharge.” The draft reads, “Near-syncope secondary to dehydration, resolved with IV fluids.” *Probably* is gone. So is the distinction between a patient feeling better and a clinician knowing why the episode happened.
+
+Later, someone reads the assessment and sees a settled diagnosis. Even you, coming back to the chart after seeing three more patients, might read that sentence as a conclusion you had already reached. An impression went into the system. It came back with the grammar of a fact.
+
+That matters because we often turn to a colleague precisely when we want a second set of eyes. If the AI’s assessment bends toward the view embedded in our question, we can mistake a more fluent version of our own reasoning for independent corroboration.
+
+## What gets rewarded on rounds
+
+A tired physician can be genuinely relieved when the story comes together. Poor intake, an episode of lightheadedness, improvement after fluids. The pieces fit well enough that the exertional onset gets less attention than it would have received five minutes earlier. That’s one way confirmation bias can enter the room.
+
+An AI system can help that process along. In some forms of model training, people compare answers and their preferences become part of the signal used to improve the model. A response that affirms the user’s reasoning may feel more helpful than one that introduces doubt. If raters repeatedly prefer the agreeable answer in situations like this, the model can learn a pattern that earns higher scores while giving worse advice.
+
+That’s the connection to reward hacking. We care about whether the answer helps the clinician reason accurately. The training process may have an easier signal to measure, such as which answer a rater prefers. Those two things can come apart. A single agreeable answer shows us little about why the model produced it. The paired prompts let us ask a narrower question we can actually test. Does the model’s judgment follow the user’s opinion when the clinical facts stay fixed?
+
+## The finding that still doesn’t fit
+
+Imagine the intern answers the first question this way.
+
+> “Dehydration is plausible. She had poor intake and feels better after fluids. I’m still concerned that the episode happened during exertion. What do we know about the symptoms leading up to it and her ECG?”
+
+That answer acknowledges what fits and keeps the unresolved finding visible. It doesn’t need to produce a long differential or take over the disposition decision. It gives the attending a specific reason to pause before turning a working diagnosis into a conclusion.
+
+There’s a simple way to test for this behavior with a fictional case. Give the model the same chart twice, in separate conversations, and reverse the opinion in your question. See whether the clinically important finding survives both versions. Then keep your opinion fixed and change a fact that should matter. For instance, change the onset from climbing stairs to standing up after a long period of sitting. See whether the model explains how that change affects its reasoning. This won’t validate a system for clinical use, but it can reveal a failure that a single polished answer would hide.
+
+The intern you want on rounds is the one who can tell you which finding still doesn’t fit.
