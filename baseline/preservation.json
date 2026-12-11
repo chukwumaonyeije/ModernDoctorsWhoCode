@@ -3898,6 +3898,17 @@
     },
     "/projects/back-to-build/hostinger-test.html": {
       "canonical": []
+    },
+    "/blog/decision-journal/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/decision-journal/"
+      ]
+    },
+    "/projects/decision-journal/demo.html": {
+      "canonical": []
+    },
+    "/projects/decision-journal/hostinger-test.html": {
+      "canonical": []
     }
   },
   "articles": {
@@ -22635,6 +22646,84 @@
         ],
         "bodyTextHash": "760c4aa69b6c6f4d2f6c166abefe40997f45be553ba3dd5df78b4c5bafdce18d"
       }
+    },
+    "decision-journal.mdx": {
+      "id": "decision-journal",
+      "route": "/blog/decision-journal/",
+      "bodyHash": "dde62aa3cc5adcef66192bc6191c177ea87040d3ee7dcb4098f386fb1753010b",
+      "frontmatter": {
+        "audioUrl": "/audio/decision-journal.mp3",
+        "title": "Decision Journal: Give Your Future Self the Reasons",
+        "description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
+        "pubDate": "2026-12-11",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "category": "Technology",
+        "tags": [
+          "Hermes",
+          "Python",
+          "SQLite",
+          "AI Agents",
+          "Physician Development"
+        ],
+        "featured": false,
+        "draft": false,
+        "readingTime": 6,
+        "image": {
+          "url": "/images/posts/decision-journal-hero.png",
+          "alt": "An original decision record connected to an appended outcome review, with separate open, due, and reviewed counts."
+        }
+      },
+      "rendered": {
+        "title": "Decision Journal: Give Your Future Self the Reasons | Doctors Who Code",
+        "description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/decision-journal/"
+        ],
+        "published": "2026-12-11T00:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/decision-journal.png",
+        "audio": [
+          "/audio/decision-journal.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/decision-journal-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Decision Journal: Give Your Future Self the Reasons | Doctors Who Code",
+          "og:description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
+          "og:image": "https://www.doctorswhocode.blog/og/decision-journal.png",
+          "og:image:alt": "Decision Journal: Give Your Future Self the Reasons | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/decision-journal/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Decision Journal: Give Your Future Self the Reasons | Doctors Who Code",
+          "twitter:description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/decision-journal.png",
+          "article:published_time": "2026-12-11T00:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "preserve-the-original-choice",
+          "confidence-is-a-description-not-a-verdict",
+          "a-review-date-needs-a-clear-meaning",
+          "give-hermes-a-bounded-role",
+          "try-the-working-example",
+          "the-live-hostinger-test",
+          "use-it-on-your-own-backend",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "95bac759be1539e0ca51a3e5a672882ba4f4b9caffee32ab4b559de811ea622c"
+      }
     }
   },
   "sourceHashes": {
@@ -23072,7 +23161,12 @@
     "/downloads/back-to-build-v1.0.0.zip": "1798c1f0fadb204742e6cc3093bfa1e14644fce9db713ed948e5b31a3eb572cd",
     "/images/posts/back-to-build-hero.png": "64fbd78fd624a9eb36c665c86c3cd5916a10ba4386b0fc37906797fda932a190",
     "/projects/back-to-build/demo.html": "eb17e0031b9bc9424a2426434b418f79b9b6b94b8f2b5b7d037fe9e3f2c38e28",
-    "/projects/back-to-build/hostinger-test.html": "3d6bb2d1deebda9a2566a7f128af14109f1d72c94abb0631ba004a29e2f68112"
+    "/projects/back-to-build/hostinger-test.html": "3d6bb2d1deebda9a2566a7f128af14109f1d72c94abb0631ba004a29e2f68112",
+    "/audio/decision-journal.mp3": "ebf5a2e1cd1780af063a0ca25b715d4ccd946005806cdbb00505de9a65ee515c",
+    "/downloads/decision-journal-v1.0.0.zip": "abe5b5432f1abe14093db5e1c1360616261d9e3ae04ccc1573e7d2ecef0b6448",
+    "/images/posts/decision-journal-hero.png": "0f3e4de04528fa049993705e2f25deb5a9716cea96aad65619879638d1447bc0",
+    "/projects/decision-journal/demo.html": "5340a1ce07cea1be189044afd0f795073e4d7511d17dd4d855503a597cc32dc8",
+    "/projects/decision-journal/hostinger-test.html": "462afea23d6ab083254cbe2f175ec0b121c2058d58409ccb903ea4c8504ba0ea"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23733,7 +23827,11 @@
     "/audio/back-to-build.mp3",
     "/downloads/back-to-build-v1.0.0.zip",
     "/images/posts/back-to-build-hero.png",
-    "/og/back-to-build.png"
+    "/og/back-to-build.png",
+    "/audio/decision-journal.mp3",
+    "/downloads/decision-journal-v1.0.0.zip",
+    "/images/posts/decision-journal-hero.png",
+    "/og/decision-journal.png"
   ],
   "redirects": [
     {
@@ -24982,6 +25080,11 @@
       "title": "Back to Build: A Hermes Skill for the Project You Left Unfinished",
       "description": "Build a non-clinical Hermes workflow that reads Git history, identifies unfinished work, and turns repository evidence into a focused plan for your next session.",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/decision-journal/": {
+      "title": "Decision Journal: Give Your Future Self the Reasons",
+      "description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25755,6 +25858,7 @@
     "https://www.doctorswhocode.blog/tags/software-maintenance/",
     "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/",
     "https://www.doctorswhocode.blog/blog/shelf-to-insight/",
-    "https://www.doctorswhocode.blog/blog/back-to-build/"
+    "https://www.doctorswhocode.blog/blog/back-to-build/",
+    "https://www.doctorswhocode.blog/blog/decision-journal/"
   ]
 }
