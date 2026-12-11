@@ -1,0 +1,117 @@
+---
+title: "Decision Journal: Give Your Future Self the Reasons"
+description: "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit."
+pubDate: "2026-12-11"
+author: "Chukwuma Onyeije, MD, FACOG"
+category: "Technology"
+tags: ["Hermes", "Python", "SQLite", "AI Agents", "Physician Development"]
+featured: false
+draft: false
+readingTime: 6
+image:
+  url: "/images/posts/decision-journal-hero.png"
+  alt: "An original decision record connected to an appended outcome review, with separate open, due, and reviewed counts."
+---
+
+The fictional decision was simple: build a small command-line tool or start with a full web application. The recorded choice was the smaller tool. The expectation was one usable command.
+
+In the live Hostinger test, Hermes appended an outcome review to that record. An independent comparison confirmed that the original decision fields had not changed. The report then showed one reviewed decision, one due for review, and one still open.
+
+Decision Journal is a non-clinical project for Hermes. It stores everyday choices about learning, writing, and software projects, then helps the reader revisit them with the original reasons still visible.
+
+For a physician learning to build, the technical problem is manageable: store a record, append a related record, and show how the two differ. The design question is more interesting. Which information should an agent be allowed to revise?
+
+## Preserve the original choice
+
+A decision record contains a title, at least two alternatives, the chosen option, the reason, an observable expectation, a confidence rating, and a review date. The choice must match one of the alternatives.
+
+The helper writes that record to SQLite. Later reviews go into a separate table linked by decision ID. A review records an outcome label, observed evidence, a lesson, and the review date.
+
+There is no edit command that lets a later outcome rewrite the original expectation. Database triggers also reject ordinary updates and deletes on both tables.
+
+That is an application boundary. An operator with full database access can change the schema. The project does not claim to provide a tamper-proof audit trail.
+
+The useful contract is narrower: recording a review through the supported workflow preserves the original decision.
+
+## Confidence is a description, not a verdict
+
+The journal accepts a confidence rating from zero to 100. In this project, that number describes the reader's confidence in the choice. It is not a calibrated probability or a validated measure of decision quality.
+
+The outcome labels are equally modest: better, as expected, worse, or mixed. They summarize the reader's report. The supporting evidence and lesson carry the detail.
+
+A favorable outcome alone does not establish that the reasoning was sound. A disappointing result does not tell us which assumption failed. Hermes should ask about the record and evidence before proposing an interpretation.
+
+The skill separates three things: the original record, the reported outcome, and the agent's interpretation. Each interpretation should point back to actual decision and review IDs.
+
+## A review date needs a clear meaning
+
+The dashboard divides decisions into open, due, and reviewed. An unreviewed decision becomes due when its review date arrives. Once a dated review is present, it counts as reviewed for that snapshot.
+
+The helper requires an explicit as-of date for due lists and reports. This avoids letting a server's timezone silently decide what the reader means by today.
+
+Dates remain user-entered. An as-of report filters those dates; it does not reconstruct what the database actually contained on that day. Future-dated decisions and reviews are excluded from an earlier report.
+
+Recording a review date does not create a reminder. Notifications and recurring review schedules are outside this version's scope.
+
+## Give Hermes a bounded role
+
+Hermes helps collect missing information, save a requested decision, find due reviews, and compare expectations with reported results. It should not invent the user's choice, confidence, evidence, or lesson.
+
+For a review conversation, the prompt can be short:
+
+```text
+Compare my original expectation for decision 1 with review 1.
+Separate the saved record from your interpretation.
+What evidence would help me understand the difference?
+```
+
+For a possible Doctors Who Code article, ask for a thesis supported by specific decision and review IDs. A proposed essay should still distinguish the reader's experience from the agent's inference.
+
+The project follows Hermes's documented skill format: a `SKILL.md` file defines the workflow, and a Python helper performs the data operations. [Hermes skill authoring documentation](https://hermesagent.com/docs/developer-guide/creating-skills)
+
+The helper uses Python's standard library and makes no model calls. Hermes interpretation uses the configured model and its ordinary provider billing.
+
+## Try the working example
+
+[Download Decision Journal](/downloads/decision-journal-v1.0.0.zip), extract it, and run this command from the project directory:
+
+```sh
+python demo.py demo-run
+```
+
+Open `demo-run/journal.html`. The page supports search, status filters, and expandable reviews. The demo creates a temporary database and exports a snapshot using fictional learning and writing decisions.
+
+The report includes HTML, JSON, and Markdown. The HTML page is read-only; new records go through the helper, then the report is regenerated.
+
+[Explore the fictional sample journal](/projects/decision-journal/demo.html). The download includes the helper, tests, installer, and setup instructions. Python 3.10 or later is required; there are no additional Python packages to install.
+
+## The live Hostinger test
+
+All 12 automated tests passed locally and again on Hostinger. They cover persistence, input validation, date boundaries, appended reviews, SQL mutation rejection, report escaping, and refusal to replace existing journals or reports.
+
+The live acceptance test used the installed skill in a real Hermes agent session, with DeepSeek V4.1 Flash through OpenRouter. The agent created three fictional decisions in a separate database and saved a snapshot before adding a review.
+
+It then appended review 1 to decision 1, checked what was due as of December 11, 2026, and exported HTML, JSON, and Markdown. Independent inspection confirmed the exact review text, the one-open/one-due/one-reviewed counts, and unchanged original fields for all three decisions. The personal journal still held no decisions or reviews.
+
+The interpretation remained modest: the first decision's reported result matched its expectation. That single fictional example did not establish decision quality or causation.
+
+[Inspect the actual Hostinger test dashboard](/projects/decision-journal/hostinger-test.html). This verified the live backend used by my Hermes Desktop 1.0 setup. The desktop interface and slash-command discovery were not directly tested.
+
+## Use it on your own backend
+
+Put the project on the machine where Hermes runs and install the skill into that backend's Hermes home. A Windows desktop client does not make a Windows folder available to a remote Linux container.
+
+On the Hostinger setup used here, a fresh chat can start with:
+
+```text
+/decision-journal
+Use my journal at /opt/data/decisions/journal.sqlite.
+Help me record a decision about my next learning project.
+Ask for missing information and preserve my original wording.
+```
+
+Use the actual path for your installation. If slash discovery is unavailable, ask Hermes to read the installed `SKILL.md` and follow it.
+
+Decision Journal joins [Shelf to Insight](/blog/shelf-to-insight/) and [Back to Build](/blog/back-to-build/) as a practical non-clinical build for [Learn to Code](/paths/learn-to-code/). Each gives the agent a small source of truth and an output that can be checked.
+
+The result should help a future reader understand the choice as it was made. Keep the reasons available before the outcome makes them easy to rewrite.
