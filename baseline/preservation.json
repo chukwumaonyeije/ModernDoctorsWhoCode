@@ -3876,6 +3876,17 @@
       "canonical": [
         "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/"
       ]
+    },
+    "/blog/shelf-to-insight/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/shelf-to-insight/"
+      ]
+    },
+    "/projects/shelf-to-insight/demo.html": {
+      "canonical": []
+    },
+    "/projects/shelf-to-insight/hostinger-test.html": {
+      "canonical": []
     }
   },
   "articles": {
@@ -22456,6 +22467,85 @@
         ],
         "bodyTextHash": "d349d6ef9982ed8cf7fa93c688b1d0cf84c87719ae90951867f22c4d90c0dcc3"
       }
+    },
+    "shelf-to-insight.mdx": {
+      "id": "shelf-to-insight",
+      "route": "/blog/shelf-to-insight/",
+      "bodyHash": "83846c450733c80dddc167d68ae3103213b56024e95291c3de04421e95ea379c",
+      "frontmatter": {
+        "audioUrl": "/audio/shelf-to-insight.mp3",
+        "title": "Shelf to Insight: A Reading Companion Built for Hermes",
+        "description": "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections.",
+        "pubDate": "2026-12-11",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "category": "Technology",
+        "tags": [
+          "Hermes",
+          "Books",
+          "Python",
+          "AI Agents",
+          "Physician Development"
+        ],
+        "featured": false,
+        "draft": false,
+        "readingTime": 6,
+        "image": {
+          "url": "/images/posts/shelf-to-insight-hero.png",
+          "alt": "Books, reading notes, and a verified next-read shortlist connected in the Shelf to Insight workflow."
+        }
+      },
+      "rendered": {
+        "title": "Shelf to Insight: A Reading Companion Built for Hermes | Doctors Who Code",
+        "description": "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/shelf-to-insight/"
+        ],
+        "published": "2026-12-11T00:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/shelf-to-insight.png",
+        "audio": [
+          "/audio/shelf-to-insight.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/shelf-to-insight-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Shelf to Insight: A Reading Companion Built for Hermes | Doctors Who Code",
+          "og:description": "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections.",
+          "og:image": "https://www.doctorswhocode.blog/og/shelf-to-insight.png",
+          "og:image:alt": "Shelf to Insight: A Reading Companion Built for Hermes | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/shelf-to-insight/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Shelf to Insight: A Reading Companion Built for Hermes | Doctors Who Code",
+          "twitter:description": "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/shelf-to-insight.png",
+          "article:published_time": "2026-12-11T00:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "a-shelf-needs-more-than-a-title",
+          "make-the-next-choice-explainable",
+          "the-reflection-record",
+          "connect-ideas-without-inventing-the-reader",
+          "open-the-bookshelf",
+          "give-hermes-a-defined-job",
+          "the-hostinger-test",
+          "start-with-your-own-books",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "4be593da07f4ba1adbec4c66a5bed7bfa246a3565ed4433e3dcd35952ccfae93"
+      }
     }
   },
   "sourceHashes": {
@@ -22883,7 +22973,12 @@
     "/images/posts/i-stopped-using-my-ai-agent-it-kept-running-hero.png": "40c8e7dc9d43cb78a55826a1ff0ddc302f5fc99a7bf33a68bdcb9679f106edd4",
     "/audio/i-stopped-using-my-ai-agent-it-kept-running.mp3": "9c5d438f81783c1a94ab2541aea4db9207bebcd2275dd95873ac4e285e775619",
     "/images/posts/the-sycophantic-intern-hero.png": "a4da4171480f91109abf861eece2a79f0a2f675925167d6123ec69c61ea11b9f",
-    "/audio/the-sycophantic-intern.mp3": "83214c6010362be99f70ee490c449f95501a2caa5f6c1286a7441717d0cea36a"
+    "/audio/the-sycophantic-intern.mp3": "83214c6010362be99f70ee490c449f95501a2caa5f6c1286a7441717d0cea36a",
+    "/audio/shelf-to-insight.mp3": "209a90a6f9595a846cdf4b1ad7af6db0801eabc4855e70d3ed374c04f168a54d",
+    "/downloads/shelf-to-insight-v1.0.0.zip": "c4f5b51e376435daca6e2469a40dcb0ffd63bdfc7b06012b28bf5d39488748ee",
+    "/images/posts/shelf-to-insight-hero.png": "863476dd37610d0029f735a201ba943cf8bf3d11df8cecad2bb982dbd6545843",
+    "/projects/shelf-to-insight/demo.html": "422fb3defead9c8903d316c2b3df1ca3a611590b1460ebebf9148bf2c1e83c31",
+    "/projects/shelf-to-insight/hostinger-test.html": "57894782d094ebbc1dcf4a5e71e3bd5d6ce97556bb5d4b03e64637f4b4f81906"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23536,7 +23631,11 @@
     "/og/i-stopped-using-my-ai-agent-it-kept-running.png",
     "/images/posts/the-sycophantic-intern-hero.png",
     "/audio/the-sycophantic-intern.mp3",
-    "/og/the-sycophantic-intern.png"
+    "/og/the-sycophantic-intern.png",
+    "/audio/shelf-to-insight.mp3",
+    "/downloads/shelf-to-insight-v1.0.0.zip",
+    "/images/posts/shelf-to-insight-hero.png",
+    "/og/shelf-to-insight.png"
   ],
   "redirects": [
     {
@@ -24775,6 +24874,11 @@
       "title": "The Sycophantic Intern",
       "description": "Why an AI that agrees with the attending can reinforce clinical errors, and how to test whether its judgment follows the evidence.",
       "published": "Wed, 09 Dec 2026 01:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/shelf-to-insight/": {
+      "title": "Shelf to Insight: A Reading Companion Built for Hermes",
+      "description": "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections.",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25546,6 +25650,7 @@
     "https://www.doctorswhocode.blog/tags/buzz/",
     "https://www.doctorswhocode.blog/tags/self-hosting/",
     "https://www.doctorswhocode.blog/tags/software-maintenance/",
-    "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/"
+    "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/",
+    "https://www.doctorswhocode.blog/blog/shelf-to-insight/"
   ]
 }
