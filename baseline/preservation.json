@@ -3887,6 +3887,17 @@
     },
     "/projects/shelf-to-insight/hostinger-test.html": {
       "canonical": []
+    },
+    "/blog/back-to-build/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/back-to-build/"
+      ]
+    },
+    "/projects/back-to-build/demo.html": {
+      "canonical": []
+    },
+    "/projects/back-to-build/hostinger-test.html": {
+      "canonical": []
     }
   },
   "articles": {
@@ -22546,6 +22557,84 @@
         ],
         "bodyTextHash": "4be593da07f4ba1adbec4c66a5bed7bfa246a3565ed4433e3dcd35952ccfae93"
       }
+    },
+    "back-to-build.mdx": {
+      "id": "back-to-build",
+      "route": "/blog/back-to-build/",
+      "bodyHash": "b58654406773e92a58f7e7b96892e601137cb61aee6ce8aa05eafc4e37bbb94d",
+      "frontmatter": {
+        "audioUrl": "/audio/back-to-build.mp3",
+        "title": "Back to Build: A Hermes Skill for the Project You Left Unfinished",
+        "description": "Build a non-clinical Hermes workflow that reads Git history, identifies unfinished work, and turns repository evidence into a focused plan for your next session.",
+        "pubDate": "2026-12-11",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "category": "Technology",
+        "tags": [
+          "Hermes",
+          "AI Agents",
+          "Python",
+          "Git",
+          "Physician Development"
+        ],
+        "featured": false,
+        "draft": false,
+        "readingTime": 6,
+        "image": {
+          "url": "/images/posts/back-to-build-hero.png",
+          "alt": "A Git restart brief showing one staged, one unstaged, and one untracked file, followed by a proposed coding session."
+        }
+      },
+      "rendered": {
+        "title": "Back to Build: A Hermes Skill for the Project You Left Unfinished | Doctors Who Code",
+        "description": "Build a non-clinical Hermes workflow that reads Git history, identifies unfinished work, and turns repository evidence into a focused plan for your next session.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/back-to-build/"
+        ],
+        "published": "2026-12-11T00:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/back-to-build.png",
+        "audio": [
+          "/audio/back-to-build.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/back-to-build-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Build a non-clinical Hermes workflow that reads Git history, identifies unfinished work, and turns repository evidence into a focused plan for your next session.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "Back to Build: A Hermes Skill for the Project You Left Unfinished | Doctors Who Code",
+          "og:description": "Build a non-clinical Hermes workflow that reads Git history, identifies unfinished work, and turns repository evidence into a focused plan for your next session.",
+          "og:image": "https://www.doctorswhocode.blog/og/back-to-build.png",
+          "og:image:alt": "Back to Build: A Hermes Skill for the Project You Left Unfinished | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/back-to-build/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "Back to Build: A Hermes Skill for the Project You Left Unfinished | Doctors Who Code",
+          "twitter:description": "Build a non-clinical Hermes workflow that reads Git history, identifies unfinished work, and turns repository evidence into a focused plan for your next session.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/back-to-build.png",
+          "article:published_time": "2026-12-11T00:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "the-restart-brief",
+          "evidence-before-interpretation",
+          "a-small-project-with-a-visible-contract",
+          "run-the-example",
+          "connect-the-workflow-to-hermes",
+          "the-live-hostinger-test",
+          "use-it-at-the-start-of-a-session",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "760c4aa69b6c6f4d2f6c166abefe40997f45be553ba3dd5df78b4c5bafdce18d"
+      }
     }
   },
   "sourceHashes": {
@@ -22978,7 +23067,12 @@
     "/downloads/shelf-to-insight-v1.0.0.zip": "c4f5b51e376435daca6e2469a40dcb0ffd63bdfc7b06012b28bf5d39488748ee",
     "/images/posts/shelf-to-insight-hero.png": "863476dd37610d0029f735a201ba943cf8bf3d11df8cecad2bb982dbd6545843",
     "/projects/shelf-to-insight/demo.html": "422fb3defead9c8903d316c2b3df1ca3a611590b1460ebebf9148bf2c1e83c31",
-    "/projects/shelf-to-insight/hostinger-test.html": "57894782d094ebbc1dcf4a5e71e3bd5d6ce97556bb5d4b03e64637f4b4f81906"
+    "/projects/shelf-to-insight/hostinger-test.html": "57894782d094ebbc1dcf4a5e71e3bd5d6ce97556bb5d4b03e64637f4b4f81906",
+    "/audio/back-to-build.mp3": "c30726a024ca85f2f1286697c5d565523ac1d58b96593ca33843c7bfa04498a3",
+    "/downloads/back-to-build-v1.0.0.zip": "1798c1f0fadb204742e6cc3093bfa1e14644fce9db713ed948e5b31a3eb572cd",
+    "/images/posts/back-to-build-hero.png": "64fbd78fd624a9eb36c665c86c3cd5916a10ba4386b0fc37906797fda932a190",
+    "/projects/back-to-build/demo.html": "eb17e0031b9bc9424a2426434b418f79b9b6b94b8f2b5b7d037fe9e3f2c38e28",
+    "/projects/back-to-build/hostinger-test.html": "3d6bb2d1deebda9a2566a7f128af14109f1d72c94abb0631ba004a29e2f68112"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23635,7 +23729,11 @@
     "/audio/shelf-to-insight.mp3",
     "/downloads/shelf-to-insight-v1.0.0.zip",
     "/images/posts/shelf-to-insight-hero.png",
-    "/og/shelf-to-insight.png"
+    "/og/shelf-to-insight.png",
+    "/audio/back-to-build.mp3",
+    "/downloads/back-to-build-v1.0.0.zip",
+    "/images/posts/back-to-build-hero.png",
+    "/og/back-to-build.png"
   ],
   "redirects": [
     {
@@ -24879,6 +24977,11 @@
       "title": "Shelf to Insight: A Reading Companion Built for Hermes",
       "description": "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections.",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/back-to-build/": {
+      "title": "Back to Build: A Hermes Skill for the Project You Left Unfinished",
+      "description": "Build a non-clinical Hermes workflow that reads Git history, identifies unfinished work, and turns repository evidence into a focused plan for your next session.",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25651,6 +25754,7 @@
     "https://www.doctorswhocode.blog/tags/self-hosting/",
     "https://www.doctorswhocode.blog/tags/software-maintenance/",
     "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/",
-    "https://www.doctorswhocode.blog/blog/shelf-to-insight/"
+    "https://www.doctorswhocode.blog/blog/shelf-to-insight/",
+    "https://www.doctorswhocode.blog/blog/back-to-build/"
   ]
 }
