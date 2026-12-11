@@ -1,0 +1,136 @@
+---
+title: "Shelf to Insight: A Reading Companion Built for Hermes"
+description: "Build a non-clinical Hermes reading companion to track books, choose your next read, connect your notes, and develop writing ideas grounded in your own reflections."
+pubDate: "2026-12-11"
+author: "Chukwuma Onyeije, MD, FACOG"
+category: "Technology"
+tags: ["Hermes", "Books", "Python", "AI Agents", "Physician Development"]
+featured: false
+draft: false
+readingTime: 6
+image:
+  url: "/images/posts/shelf-to-insight-hero.png"
+  alt: "Books, reading notes, and a verified next-read shortlist connected in the Shelf to Insight workflow."
+---
+
+Three fictional books entered my Hermes test library on Hostinger. One moved from reading to read. The remaining two received next-read scores of 12 and 10.
+
+The agent saved a reflection, generated a searchable bookshelf, and explained its ranking. Independent checks confirmed the stored records and exported files. My personal library remained empty.
+
+Shelf to Insight is a non-clinical project for Hermes. It combines a small Python program, a SQLite library, and a skill that helps an agent work with books and reading notes.
+
+For a physician learning to build, this is a manageable place to practice persistence, structured data, and AI interpretation. The records are understandable. The output can be inspected. The project can grow from a reading habit you already have.
+
+## A shelf needs more than a title
+
+A book can be wanted, started, finished, paused, or abandoned. Each state carries different information.
+
+The library records those states separately. It also stores the author, topic tags, priority, whether ownership was recorded, and the reason the reader saved the book.
+
+That last field matters. A title alone cannot recover the question that made it interesting six months ago.
+
+The database lives in a file the reader chooses. There is no book-service account to create and no external catalog required. Python's standard library provides the storage and report generation.
+
+## Make the next choice explainable
+
+Ask Hermes what to read next, and the skill starts with books already on the want-to-read shelf.
+
+The helper assigns two points per priority level, three points per matching topic tag, and one point when ownership is recorded. It returns the score and the matching tags alongside each candidate.
+
+This is a deliberately simple rule. The reader can inspect why a title rose to the top. A high score reflects saved preferences; it does not claim the book is better, shorter, or more relevant in ways the database cannot establish.
+
+Hermes can explain the shortlist and discuss the choice. The arithmetic remains in the helper. If the requested topic has no matching tags, the agent should say so.
+
+## The reflection record
+
+Reading notes have four types: insight, question, application, and quote.
+
+An insight records what the reader understood. A question preserves uncertainty. An application records something the reader wants to try. A quote stores user-supplied wording with a required source locator.
+
+The locator can identify a page and edition, a chapter, or an audiobook timestamp. Requiring it encourages traceability. It does not verify that the quotation is accurate.
+
+This creates a useful boundary for the agent. A reader's reflection, a recorded quotation, and an AI interpretation are different kinds of information. The skill tells Hermes to preserve those distinctions.
+
+A book marked read does not give the agent access to its text. An empty notes field is missing evidence.
+
+## Connect ideas without inventing the reader
+
+The more interesting prompt comes after a few notes exist:
+
+```text
+Compare my notes on books 2 and 5. Cite note IDs.
+What connection is supported, and what context is missing?
+```
+
+The agent has something concrete to work from. It can point to two reflections and propose a relationship. The reader can accept, reject, or refine it.
+
+For Doctors Who Code, that can become an editorial workflow:
+
+```text
+Use my reading notes to propose three article ideas.
+Include a thesis, supporting note IDs, and claims I still need to verify.
+```
+
+The output remains a proposal. The skill does not grant permission to publish, invent a personal experience, or treat an unread book as part of the author's completed reading.
+
+The reflection record gives the draft a basis that can be checked.
+
+## Open the bookshelf
+
+[Download the complete project](/downloads/shelf-to-insight-v1.0.0.zip), extract it, and open a terminal in the project directory. The included demo runs with one command:
+
+```sh
+python demo.py demo-run
+```
+
+Open `demo-run/bookshelf.html`. The page supports text search, reading-status filters, and expandable notes. It also shows the next-read shortlist and the rule behind its scores.
+
+The report is a read-only snapshot. Adding a book or saving a note updates the SQLite library through the helper. Generating another report reflects those changes.
+
+Alongside the HTML page, the helper exports a Markdown reading journal and a JSON file. The journal is portable. The JSON gives Hermes structured evidence.
+
+The demo uses fictional books and reflections so it can be shared without exposing a real library.
+
+[Explore the six-book sample shelf](/projects/shelf-to-insight/demo.html), or [inspect the three-book report produced by the live Hostinger test](/projects/shelf-to-insight/hostinger-test.html).
+
+## Give Hermes a defined job
+
+The skill follows Hermes's documented pattern of a `SKILL.md` file with supporting scripts. Its instructions cover library selection, helper commands, interpretation, and verification. [Hermes skill authoring documentation](https://hermesagent.com/docs/developer-guide/creating-skills)
+
+For a remote setup, the database and helper must be on the selected backend. A Windows desktop client does not make a local Windows path available inside a Hostinger container.
+
+The helper needs Python 3.10 or later and makes no model calls. Hermes uses its configured model when discussing the notes or proposing writing ideas, with the provider's normal usage and billing.
+
+## The Hostinger test
+
+All 12 automated tests passed locally and again on Hostinger under Python 3.13.5. They cover persistence, duplicate detection, reading-state changes, note storage, quotation locators, and shortlist scoring. They also check report escaping and refusal to replace an existing library or report directory.
+
+The next check used a real Hermes agent session with the installed skill and DeepSeek V4.1 Flash through OpenRouter. The agent ran the helper against a separate acceptance-test database. It created three fictional books, stored one insight, changed a reading status, and exported the HTML bookshelf, JSON library, and Markdown journal.
+
+For the topic `craft`, the first book scored 12: eight priority points, three topic-match points, and one ownership point. The second scored 10 from priority alone. The finished book stayed in the library and correctly disappeared from the next-read shortlist.
+
+Independent inspection confirmed the scores, exact note text, reading states, and all three report files. The installed code matched the uploaded package. The personal library still held zero books and zero notes.
+
+There was an infrastructure lesson too. The command-line test could not connect from the companion container. Running it as the existing Hermes service user inside the original gateway container worked, without changing connection settings or file ownership.
+
+The test exercised the live Hostinger agent behind my Hermes Desktop 1.0 setup. It did not verify the desktop interface or slash-command discovery: the computer-use tool blocked automation of the Hermes app. That distinction belongs in the test result.
+
+The project does not import Goodreads records, discover new books automatically, or measure whether the reader remembers more.
+
+## Start with your own books
+
+The download includes setup instructions, an installer, and a fictional demo. After installing on the selected Hermes backend, start a fresh chat and supply your actual library path:
+
+```text
+/shelf-to-insight
+Use my personal library at /opt/data/reading/library.sqlite.
+Help me add the first book I want to read.
+```
+
+The path above matches my Hostinger setup. Use the path for your own installation. If the slash command is unavailable, ask Hermes to read the installed `SKILL.md` and follow it.
+
+This project fits the practical work in [Learn to Code](/paths/learn-to-code/). For the agent-design principles behind it, continue with [Your First Agentic Workflow](/blog/your-first-agentic-workflow).
+
+Its first obligation is smaller and observable: preserve the reading record and make the agent's interpretation traceable to it.
+
+The reader supplies the experience. The system should keep that experience distinct from what it generates.
