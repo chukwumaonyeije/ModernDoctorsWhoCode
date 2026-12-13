@@ -3909,6 +3909,11 @@
     },
     "/projects/decision-journal/hostinger-test.html": {
       "canonical": []
+    },
+    "/blog/the-kohls-principle/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/the-kohls-principle/"
+      ]
     }
   },
   "articles": {
@@ -22724,6 +22729,87 @@
         ],
         "bodyTextHash": "95bac759be1539e0ca51a3e5a672882ba4f4b9caffee32ab4b559de811ea622c"
       }
+    },
+    "the-kohls-principle.mdx": {
+      "id": "the-kohls-principle",
+      "route": "/blog/the-kohls-principle/",
+      "bodyHash": "38fe38967f4aa7b1ffbfefcd5b5463c4c644348d647ba2356537160bae7a59df",
+      "frontmatter": {
+        "audioUrl": "/audio/the-kohls-principle.mp3",
+        "title": "The Kohl's Principle: Why Physician Developers Need to Declutter Their Technology Stack",
+        "description": "Every tool creates a maintenance obligation. A lesson from Kohl's helps physician developers decide what to preserve, restore, and remove from their stack.",
+        "pubDate": "2026-12-13",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "category": "Physician Development",
+        "tags": [
+          "physician-developer",
+          "technology-debt",
+          "ai-agents",
+          "tool-sprawl",
+          "workflow-design",
+          "doctors-who-code"
+        ],
+        "image": {
+          "url": "/images/posts/the-kohls-principle-hero.png",
+          "alt": "Tangled software panels and cables resolve into three connected cyan modules beside a stethoscope on a navy desk."
+        },
+        "featured": false,
+        "draft": false
+      },
+      "rendered": {
+        "title": "The Kohl's Principle: Why Physician Developers Need to Declutter Their Technology Stack | Doctors Who Code",
+        "description": "Every tool creates a maintenance obligation. A lesson from Kohl's helps physician developers decide what to preserve, restore, and remove from their stack.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/the-kohls-principle/"
+        ],
+        "published": "2026-12-13T00:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/the-kohls-principle.png",
+        "audio": [
+          "/audio/the-kohls-principle.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/the-kohls-principle-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Every tool creates a maintenance obligation. A lesson from Kohl's helps physician developers decide what to preserve, restore, and remove from their stack.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "The Kohl's Principle: Why Physician Developers Need to Declutter Their Technology Stack | Doctors Who Code",
+          "og:description": "Every tool creates a maintenance obligation. A lesson from Kohl's helps physician developers decide what to preserve, restore, and remove from their stack.",
+          "og:image": "https://www.doctorswhocode.blog/og/the-kohls-principle.png",
+          "og:image:alt": "The Kohl's Principle: Why Physician Developers Need to Declutter Their Technology Stack | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/the-kohls-principle/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "The Kohl's Principle: Why Physician Developers Need to Declutter Their Technology Stack | Doctors Who Code",
+          "twitter:description": "Every tool creates a maintenance obligation. A lesson from Kohl's helps physician developers decide what to preserve, restore, and remove from their stack.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/the-kohls-principle.png",
+          "article:published_time": "2026-12-13T00:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "i-what-kohls-brought-back-into-focus",
+          "ii-every-tool-leaves-an-obligation-behind",
+          "iii-preserve-restore-remove",
+          "preserve-the-functions-people-depend-on",
+          "restore-what-simplification-damaged",
+          "remove-what-no-longer-has-a-job",
+          "iv-watch-the-work-happen",
+          "v-the-review-a-tool-must-survive",
+          "vi-subtraction-requires-ownership",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "af7f5e2215b9f97636516b88850c90a395c112d2c3f1b093b292b323e89d1136"
+      }
     }
   },
   "sourceHashes": {
@@ -23166,7 +23252,9 @@
     "/downloads/decision-journal-v1.0.0.zip": "abe5b5432f1abe14093db5e1c1360616261d9e3ae04ccc1573e7d2ecef0b6448",
     "/images/posts/decision-journal-hero.png": "0f3e4de04528fa049993705e2f25deb5a9716cea96aad65619879638d1447bc0",
     "/projects/decision-journal/demo.html": "5340a1ce07cea1be189044afd0f795073e4d7511d17dd4d855503a597cc32dc8",
-    "/projects/decision-journal/hostinger-test.html": "462afea23d6ab083254cbe2f175ec0b121c2058d58409ccb903ea4c8504ba0ea"
+    "/projects/decision-journal/hostinger-test.html": "462afea23d6ab083254cbe2f175ec0b121c2058d58409ccb903ea4c8504ba0ea",
+    "/audio/the-kohls-principle.mp3": "7210615a74a083ead4dd883d75915d5742df7dfefe5b9288a7920bbf5fb725d6",
+    "/images/posts/the-kohls-principle-hero.png": "0551cb8cb6250fee30c0982a02db91c877f4c5b4eb02bde9348ba61104936ce4"
   },
   "endpoints": [
     "/.well-known/chukwuma-onyeije-identity.txt",
@@ -23831,7 +23919,10 @@
     "/audio/decision-journal.mp3",
     "/downloads/decision-journal-v1.0.0.zip",
     "/images/posts/decision-journal-hero.png",
-    "/og/decision-journal.png"
+    "/og/decision-journal.png",
+    "/audio/the-kohls-principle.mp3",
+    "/images/posts/the-kohls-principle-hero.png",
+    "/og/the-kohls-principle.png"
   ],
   "redirects": [
     {
@@ -25085,6 +25176,11 @@
       "title": "Decision Journal: Give Your Future Self the Reasons",
       "description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    "https://www.doctorswhocode.blog/blog/the-kohls-principle/": {
+      "title": "The Kohl&apos;s Principle: Why Physician Developers Need to Declutter Their Technology Stack",
+      "description": "Every tool creates a maintenance obligation. A lesson from Kohl&apos;s helps physician developers decide what to preserve, restore, and remove from their stack.",
+      "published": "Sun, 13 Dec 2026 00:00:00 GMT"
     }
   },
   "sitemapUrls": [
@@ -25859,6 +25955,7 @@
     "https://www.doctorswhocode.blog/blog/the-sycophantic-intern/",
     "https://www.doctorswhocode.blog/blog/shelf-to-insight/",
     "https://www.doctorswhocode.blog/blog/back-to-build/",
-    "https://www.doctorswhocode.blog/blog/decision-journal/"
+    "https://www.doctorswhocode.blog/blog/decision-journal/",
+    "https://www.doctorswhocode.blog/blog/the-kohls-principle/"
   ]
 }

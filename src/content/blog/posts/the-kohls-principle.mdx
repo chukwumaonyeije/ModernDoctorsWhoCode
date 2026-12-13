@@ -1,0 +1,119 @@
+---
+audioUrl: /audio/the-kohls-principle.mp3
+title: "The Kohl's Principle: Why Physician Developers Need to Declutter Their Technology Stack"
+description: "Every tool creates a maintenance obligation. A lesson from Kohl's helps physician developers decide what to preserve, restore, and remove from their stack."
+pubDate: "2026-12-13"
+author: "Chukwuma Onyeije, MD, FACOG"
+authorUrl: "https://www.linkedin.com/in/chukwumaonyeije"
+category: "Physician Development"
+tags: ["physician-developer", "technology-debt", "ai-agents", "tool-sprawl", "workflow-design", "doctors-who-code"]
+image:
+  url: "/images/posts/the-kohls-principle-hero.png"
+  alt: "Tangled software panels and cables resolve into three connected cyan modules beside a stethoscope on a navy desk."
+featured: false
+draft: false
+---
+
+A colleague stopped me in the hallway a few weeks ago.
+
+"What AI tools are you actually using these days?"
+
+I started to answer. Then I stopped. I could name the tools I used every day, but I could not confidently account for everything I paid for, everything I had installed, or every dashboard still running under my name.
+
+That hesitation exposed a maintenance problem. I had added tools faster than I had established a way to review and retire them.
+
+Every addition had a reason. I no longer knew whether all those reasons still held.
+
+## I. What Kohl's brought back into focus
+
+Kohl's offered a useful example outside medicine. In its November 24, 2026 earnings release, the company reported a **1.2% increase in comparable sales** for the third quarter. That is evidence of improvement in one quarter, not proof of a durable turnaround. [Kohl's third-quarter results](https://s204.q4cdn.com/271435555/files/doc_news/Kohls-Reports-Third-Quarter-Fiscal-2026-Financial-Results-2026.pdf)
+
+The operating decisions interested me more than the sales number. The company's 2025 annual report described bringing back petite apparel and fine jewelry, alongside work to improve the availability of basics. These were capabilities customers had valued and the business had allowed to weaken. [Kohl's 2025 annual report](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000885639/15963868-e8d9-4602-bbd9-4d1348430aa0.pdf)
+
+Store changes also addressed ordinary obstacles: finding merchandise, getting help, and checking out. December reporting described call buttons and consolidated checkout areas as part of the ongoing refresh. [Reporting on Kohl's store changes](https://wisevoter.com/world/us/2026/12/09/kohls-store-refreshes-call-buttons)
+
+Those changes do not establish that subtraction caused the sales improvement. They do illustrate a useful discipline: examine what stands between the customer and the reason the business exists.
+
+I call that the **Kohl's Principle**: preserve what earns its place, restore what people need, and remove what obstructs the work.
+
+The goal is a system that serves its purpose. The number of components is secondary.
+
+## II. Every tool leaves an obligation behind
+
+A physician's technology stack accumulates quietly. A coding agent solves one problem. An integration saves a few steps. A dashboard gives a quality project somewhere to live.
+
+The project ends. The dashboard remains.
+
+Consider a few familiar examples: a weekend lab-parsing experiment that still runs on a schedule, two subscriptions serving the same workflow, or an integration whose credentials have expired without anyone noticing. These are examples of drift, not an inventory of my colleagues' systems.
+
+Each one leaves questions behind. Who owns it? What can it access? Who notices when it fails? What happens to its output?
+
+I think of this as strategic drift. The stack gradually loses alignment with the work it was built to support. An accumulation of reasonable decisions produces a system no one deliberately designed.
+
+That is part of the [low-value technical friction I have written about before](/blog/burnout-wrong-things-physician-developer-automation/). A tool can save time at the moment of use while costing attention everywhere around it.
+
+The maintenance obligation continues after the novelty disappears.
+
+## III. Preserve, restore, remove
+
+I would begin an audit with three decisions. Their order matters.
+
+### Preserve the functions people depend on
+
+Start with the work: consultation, interpretation, communication, follow-up, and handoff. Identify the systems that support those functions and the safeguards that make their outputs reviewable.
+
+A verification step, access control, or audit trail can look like extra complexity on a diagram. Its purpose determines whether it belongs. Before removing it, establish what failure it detects or prevents and how that function will continue.
+
+An independent backup also has a distinct purpose. Two systems with similar interfaces are not necessarily redundant if one provides a tested recovery path.
+
+### Restore what simplification damaged
+
+Kohl's return to categories its customers wanted is the part of the analogy I find most useful. A smaller inventory is a poor achievement when people can no longer find what they came for.
+
+The same mistake appears in software. A cleaner interface can hide the source of a recommendation. A faster workflow can make it harder to correct an error. A consolidated dashboard can obscure who owns an unresolved item.
+
+If a change removed visibility, correction, or accountability, restore that capability. The right measure is whether someone can complete the work reliably.
+
+### Remove what no longer has a job
+
+Now examine the subscriptions, agents, integrations, and dashboards that remain. Ask what current problem each one solves and whether another maintained system already solves it.
+
+For an agent, removal includes its schedule, credentials, permissions, and downstream dependencies. Closing a browser tab does not stop a background process.
+
+For systems that handle patient information, retirement also requires attention to HIPAA obligations, retained records, vendor access, and where copies of data remain. Deleting an application is not a complete data-retirement plan.
+
+## IV. Watch the work happen
+
+An inventory tells me what exists. Observation tells me what it costs.
+
+I want to see the intake form being completed, the order reaching the sonographer, and the handoff arriving at the next clinician. I want to know where someone copies the same information twice or opens a second application because the first one cannot answer a basic question.
+
+The nurse using the form and the colleague borrowing the script often see problems that the builder has learned to work around. Their workarounds belong in the assessment.
+
+I would pair that observation with usage and failure logs. A dashboard opened every morning may still produce no useful decision. A recovery tool used once a year may be essential.
+
+Frequency tells me something. Purpose and consequence tell me more.
+
+## V. The review a tool must survive
+
+I use five questions to make the decision concrete.
+
+1. **What distinct job does it perform?** Name the user, the task, and the useful result. Include resilience or recovery when that is the actual purpose.
+2. **What evidence shows it is useful?** Look at completed work, errors caught, time saved, or a tested contingency. For an experimental subscription, thirty days is a reasonable review window. It is not an automatic deletion rule for infrequent clinical or recovery workflows.
+3. **Who owns it and reviews its output?** Name a person. Specify the review checkpoint, the failure signal, and what happens when that person is unavailable.
+4. **What can it see and change?** Document its data access, permissions, and stopping conditions. Those boundaries are part of the [harness around the model](/blog/physicians-need-to-learn-the-harness-not-just-the-model/).
+5. **What happens when it stops?** Check dependencies, retained data, and fallback procedures before retirement. Verify that the intended work still completes afterward.
+
+An agent registry can be a short, maintained document. Each entry needs a purpose, owner, data boundary, trigger, review step, last verification date, and retirement decision. Another application is unnecessary unless maintaining the document has become a real problem.
+
+Record the reason when a tool stays. Otherwise, the next audit begins with the same uncertainty.
+
+## VI. Subtraction requires ownership
+
+The hallway question should have been easy to answer. I should know which systems I use, which systems still run, and who remains responsible for them.
+
+The practical next step is an inventory followed by one completed retirement. Identify an unnecessary tool, check its dependencies, preserve required information, revoke access, stop its jobs, and verify the remaining workflow.
+
+Repeat that process on a schedule appropriate to the stack. An experiment needs an early decision. A production dependency needs continuing evidence that it works.
+
+Every tool I keep creates an obligation. I am responsible for the whole stack, including the parts I have stopped thinking about.
