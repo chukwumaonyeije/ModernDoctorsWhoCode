@@ -1,0 +1,37 @@
+---
+audioUrl: /audio/what-im-reading-the-telephone.mp3
+title: "What I'm Reading: The Telephone and the Age of Artificial Intelligence"
+description: "Reading James Gleick’s history of the telephone has me thinking about what happens when an AI scribe hears me promise a patient a call."
+pubDate: "2026-12-14"
+author: "Chukwuma Onyeije, MD, FACOG"
+authorUrl: "https://www.linkedin.com/in/chukwumaonyeije"
+category: "Clinical + Code"
+image:
+  url: "/images/posts/what-im-reading-the-telephone-hero.png"
+  alt: "A vintage telephone handset with a blue cord that turns into a speech waveform and lines of text."
+tags: ["artificial-intelligence", "ambient-documentation", "physician-developer", "books"]
+draft: false
+featured: false
+---
+
+When I call a referring obstetrician to discuss an ultrasound finding, I give very little thought to the telephone. I do have a few opinions about how long it takes to find the right number.
+
+I am partway through [*The Telephone: A New History*](https://academic.macmillan.com/academictrade/9780374618940/thetelephone/) by James Gleick, the author of *Chaos* and *The Information*. As I read, I keep wondering what I will take for granted when artificial intelligence becomes as ordinary in my practice as the telephone.
+
+## A promise in the chart
+
+Consider a sentence an ambient scribe might hear at the end of a maternal-fetal medicine consultation.
+
+> I will call you when the report comes back.
+
+A telephone carries my voice. A recording preserves it. Speech recognition gives me a transcript. A language model can put that sentence in the plan section of my note.
+
+Now suppose I give an AI agent permission to create a follow-up task. As a physician who writes software, I have to decide what counts as “the report,” especially if three studies are pending. I also have to decide where the task goes if the result arrives while I am away.
+
+And what happens if the report never comes back?
+
+That last question is the one I would put in a software test. If the system waits for a result to trigger a reminder, a missing result will never trigger one.
+
+I would create the task during the consultation and give it a date to check for the report. That way, I can still find the patient who is waiting for my call even if the lab sends nothing.
+
+**The moment I make the promise, the clock starts.**

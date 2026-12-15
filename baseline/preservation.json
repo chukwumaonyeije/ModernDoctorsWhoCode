@@ -3910,6 +3910,16 @@
     "/projects/decision-journal/hostinger-test.html": {
       "canonical": []
     },
+    "/blog/what-im-reading-the-telephone/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/blog/what-im-reading-the-telephone/"
+      ]
+    },
+    "/tags/books/": {
+      "canonical": [
+        "https://www.doctorswhocode.blog/tags/books/"
+      ]
+    },
     "/blog/the-kohls-principle/": {
       "canonical": [
         "https://www.doctorswhocode.blog/blog/the-kohls-principle/"
@@ -22730,6 +22740,77 @@
         "bodyTextHash": "95bac759be1539e0ca51a3e5a672882ba4f4b9caffee32ab4b559de811ea622c"
       }
     },
+    "what-im-reading-the-telephone.mdx": {
+      "id": "what-im-reading-the-telephone",
+      "route": "/blog/what-im-reading-the-telephone/",
+      "bodyHash": "628384cc2a425fa614eb1cfaf92f10cfdd5ac222a9180c8279bd2b217ced264b",
+      "frontmatter": {
+        "audioUrl": "/audio/what-im-reading-the-telephone.mp3",
+        "title": "What I'm Reading: The Telephone and the Age of Artificial Intelligence",
+        "description": "Reading James Gleick’s history of the telephone has me thinking about what happens when an AI scribe hears me promise a patient a call.",
+        "pubDate": "2026-12-14",
+        "author": "Chukwuma Onyeije, MD, FACOG",
+        "authorUrl": "https://www.linkedin.com/in/chukwumaonyeije",
+        "category": "Clinical + Code",
+        "image": {
+          "url": "/images/posts/what-im-reading-the-telephone-hero.png",
+          "alt": "A vintage telephone handset with a blue cord that turns into a speech waveform and lines of text."
+        },
+        "tags": [
+          "artificial-intelligence",
+          "ambient-documentation",
+          "physician-developer",
+          "books"
+        ],
+        "draft": false,
+        "featured": false
+      },
+      "rendered": {
+        "title": "What I'm Reading: The Telephone and the Age of Artificial Intelligence | Doctors Who Code",
+        "description": "Reading James Gleick’s history of the telephone has me thinking about what happens when an AI scribe hears me promise a patient a call.",
+        "canonical": [
+          "https://www.doctorswhocode.blog/blog/what-im-reading-the-telephone/"
+        ],
+        "published": "2026-12-14T00:00:00.000Z",
+        "ogImage": "https://www.doctorswhocode.blog/og/what-im-reading-the-telephone.png",
+        "audio": [
+          "/audio/what-im-reading-the-telephone.mp3"
+        ],
+        "contentMedia": [
+          {
+            "tag": "img",
+            "src": "/images/posts/what-im-reading-the-telephone-hero.png"
+          }
+        ],
+        "metadata": {
+          "description": "Reading James Gleick’s history of the telephone has me thinking about what happens when an AI scribe hears me promise a patient a call.",
+          "author": "Chukwuma Onyeije, MD, FACOG",
+          "robots": "index, follow, max-image-preview:large",
+          "og:title": "What I'm Reading: The Telephone and the Age of Artificial Intelligence | Doctors Who Code",
+          "og:description": "Reading James Gleick’s history of the telephone has me thinking about what happens when an AI scribe hears me promise a patient a call.",
+          "og:image": "https://www.doctorswhocode.blog/og/what-im-reading-the-telephone.png",
+          "og:image:alt": "What I'm Reading: The Telephone and the Age of Artificial Intelligence | Doctors Who Code",
+          "og:url": "https://www.doctorswhocode.blog/blog/what-im-reading-the-telephone/",
+          "og:type": "article",
+          "og:site_name": "Doctors Who Code",
+          "og:locale": "en_US",
+          "twitter:card": "summary_large_image",
+          "twitter:site": "@chukwumaonyeije",
+          "twitter:creator": "@chukwumaonyeije",
+          "twitter:title": "What I'm Reading: The Telephone and the Age of Artificial Intelligence | Doctors Who Code",
+          "twitter:description": "Reading James Gleick’s history of the telephone has me thinking about what happens when an AI scribe hears me promise a patient a call.",
+          "twitter:image": "https://www.doctorswhocode.blog/og/what-im-reading-the-telephone.png",
+          "article:published_time": "2026-12-14T00:00:00.000Z"
+        },
+        "headings": [
+          "article-title",
+          "a-promise-in-the-chart",
+          "share-heading",
+          "related-articles-heading"
+        ],
+        "bodyTextHash": "48d19a6c2bc13bf222d0e0a55ec2ccb3bb577dc6b231bf163993695e549598eb"
+      }
+    },
     "the-kohls-principle.mdx": {
       "id": "the-kohls-principle",
       "route": "/blog/the-kohls-principle/",
@@ -23254,6 +23335,8 @@
     "/projects/decision-journal/demo.html": "5340a1ce07cea1be189044afd0f795073e4d7511d17dd4d855503a597cc32dc8",
     "/projects/decision-journal/hostinger-test.html": "462afea23d6ab083254cbe2f175ec0b121c2058d58409ccb903ea4c8504ba0ea",
     "/audio/the-kohls-principle.mp3": "7210615a74a083ead4dd883d75915d5742df7dfefe5b9288a7920bbf5fb725d6",
+    "/audio/what-im-reading-the-telephone.mp3": "3f0cdbf36b7a059098cdaad42a7e3cbd08b8144a89c2fb684e9ba7aca157f6ee",
+    "/images/posts/what-im-reading-the-telephone-hero.png": "c2402056a56b80bda59a7f0504e0501e1a47327f81a4f7ca8d83b008a415d73d",
     "/images/posts/the-kohls-principle-hero.png": "0551cb8cb6250fee30c0982a02db91c877f4c5b4eb02bde9348ba61104936ce4"
   },
   "endpoints": [
@@ -23922,6 +24005,9 @@
     "/og/decision-journal.png",
     "/audio/the-kohls-principle.mp3",
     "/images/posts/the-kohls-principle-hero.png",
+    "/audio/what-im-reading-the-telephone.mp3",
+    "/images/posts/what-im-reading-the-telephone-hero.png",
+    "/og/what-im-reading-the-telephone.png",
     "/og/the-kohls-principle.png"
   ],
   "redirects": [
@@ -25177,6 +25263,11 @@
       "description": "Build a non-clinical Hermes decision journal that preserves your original reasons, appends outcome reviews, and turns everyday choices into evidence you can revisit.",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     },
+    "https://www.doctorswhocode.blog/blog/what-im-reading-the-telephone/": {
+      "title": "What I&apos;m Reading: The Telephone and the Age of Artificial Intelligence",
+      "description": "Reading James Gleick’s history of the telephone has me thinking about what happens when an AI scribe hears me promise a patient a call.",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
     "https://www.doctorswhocode.blog/blog/the-kohls-principle/": {
       "title": "The Kohl&apos;s Principle: Why Physician Developers Need to Declutter Their Technology Stack",
       "description": "Every tool creates a maintenance obligation. A lesson from Kohl&apos;s helps physician developers decide what to preserve, restore, and remove from their stack.",
@@ -25956,6 +26047,8 @@
     "https://www.doctorswhocode.blog/blog/shelf-to-insight/",
     "https://www.doctorswhocode.blog/blog/back-to-build/",
     "https://www.doctorswhocode.blog/blog/decision-journal/",
+    "https://www.doctorswhocode.blog/blog/what-im-reading-the-telephone/",
+    "https://www.doctorswhocode.blog/tags/books/",
     "https://www.doctorswhocode.blog/blog/the-kohls-principle/"
   ]
 }
